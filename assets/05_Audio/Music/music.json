@@ -1,0 +1,13 @@
+{
+  "full_track": "river_to_ember.ogg",
+  "loop_edit": "river_to_ember_game_loop.ogg",
+  "loop_samples": 1181400,
+  "sample_rate": 44100,
+  "duration_seconds": 26.78912,
+  "source_interval_seconds": [
+    21.94,
+    48.729
+  ],
+  "seam_samples": 2866,
+  "note": "Short game loop uses a beat and harmonic matching estimate with a 65 ms crossfade. Timing is a first pass; audition the seam in your engine."
+}

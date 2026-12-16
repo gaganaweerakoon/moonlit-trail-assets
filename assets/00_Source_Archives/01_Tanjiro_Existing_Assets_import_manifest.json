@@ -1,0 +1,1800 @@
+{
+  "project": "Moonlit Trail",
+  "season": 1,
+  "mode": "Existing assets only. No generated assets. Originals preserved in Drive. Byte-identical copies are indexed as aliases.",
+  "archive_sources": [
+    {
+      "filename": "Tanjiro_Character_Pack_QA.zip",
+      "drive_url": "https://drive.google.com/file/d/1Ylr0jAm1fwf7ZfKPSfeREKYatRh3872k/view",
+      "sha256": "9e36e9b845ecc6e1e61fd0cf1b0b91fe199c9b0bea8bfb5ee91b3a6fff0ed2df",
+      "bytes": 74231880,
+      "original_file_count": 196
+    }
+  ],
+  "source_members": 198,
+  "unique_imported_files": 193,
+  "entries": [
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/QA_Drafts/ladder_climb_up.png",
+      "categorized_path": "01_Characters/Tanjiro/Pending_QA/Platforming/ladder_climb_up.png",
+      "stored_path": "01_Characters/Tanjiro/Pending_QA/Platforming/ladder_climb_up.png",
+      "sha256": "783de7a5496a86550a82382a9df45d2dc84f28f0376c389783d115f80fce84f6",
+      "bytes": 2201727,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/music/music.json",
+      "categorized_path": "05_Audio/Music/music.json",
+      "stored_path": "05_Audio/Music/music.json",
+      "sha256": "2a35588570d230ffcb16cd72107bc42976c0a86b6e720caa94ad99635fe446fd",
+      "bytes": 407,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/music/river_to_ember.ogg",
+      "categorized_path": "05_Audio/Music/river_to_ember.ogg",
+      "stored_path": "05_Audio/Music/river_to_ember.ogg",
+      "sha256": "8d28335380f46621836853552345c7096420952c17a6e3fed7c969ee167bc442",
+      "bytes": 2651470,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/music/river_to_ember_game_loop.ogg",
+      "categorized_path": "05_Audio/Music/river_to_ember_game_loop.ogg",
+      "stored_path": "05_Audio/Music/river_to_ember_game_loop.ogg",
+      "sha256": "88fc730da4eb22ea3b65a9a827c10f202e2e69c69f9d877c7c7eef377a3d05a5",
+      "bytes": 617003,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/block.wav",
+      "categorized_path": "05_Audio/SFX/block.wav",
+      "stored_path": "05_Audio/SFX/block.wav",
+      "sha256": "d1b3dff591350b16e80da2c55745df753c4bdc49835d39910de785aa813d929d",
+      "bytes": 25964,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/breath_exertion.wav",
+      "categorized_path": "05_Audio/SFX/breath_exertion.wav",
+      "stored_path": "05_Audio/SFX/breath_exertion.wav",
+      "sha256": "470d0afe18538cb698e144429db2b93af560f32a5a48f5b669471ce84b5c6f71",
+      "bytes": 25004,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/breathing_charge.wav",
+      "categorized_path": "05_Audio/SFX/breathing_charge.wav",
+      "stored_path": "05_Audio/SFX/breathing_charge.wav",
+      "sha256": "3d371c8fa35db49372575e7ce08c3265684d47140cdf16db931732aeb02936c9",
+      "bytes": 78764,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/dash.wav",
+      "categorized_path": "05_Audio/SFX/dash.wav",
+      "stored_path": "05_Audio/SFX/dash.wav",
+      "sha256": "a2d9009c7420ed7542d4bb0e6c0686c9562d9149177034c92cc18652b390d098",
+      "bytes": 33644,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/guard_break.wav",
+      "categorized_path": "05_Audio/SFX/guard_break.wav",
+      "stored_path": "05_Audio/SFX/guard_break.wav",
+      "sha256": "efb98dbb645710a352ca6aa3ed2dfffcff53ede2d2a22833202e0c1aa84ed579",
+      "bytes": 44204,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/hinokami_ignite.wav",
+      "categorized_path": "05_Audio/SFX/hinokami_ignite.wav",
+      "stored_path": "05_Audio/SFX/hinokami_ignite.wav",
+      "sha256": "d6d8708fcfe0bad4ceda26a77b4dabdbc9fd3d6a0dd1d13dbc20d6a8085900ae",
+      "bytes": 62444,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/hinokami_impact.wav",
+      "categorized_path": "05_Audio/SFX/hinokami_impact.wav",
+      "stored_path": "05_Audio/SFX/hinokami_impact.wav",
+      "sha256": "38e5b1c2a674c615c23297f5b650fb81e9fc5f2011c9e175457351ff7a707cfa",
+      "bytes": 80684,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/hinokami_slash.wav",
+      "categorized_path": "05_Audio/SFX/hinokami_slash.wav",
+      "stored_path": "05_Audio/SFX/hinokami_slash.wav",
+      "sha256": "b57c21ff62e1299be4cb1e760c6586abd9747bfdd95cca46e2cf1d7e0a3d1db7",
+      "bytes": 78764,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/hit_heavy.wav",
+      "categorized_path": "05_Audio/SFX/hit_heavy.wav",
+      "stored_path": "05_Audio/SFX/hit_heavy.wav",
+      "sha256": "61b1f0cc50a0743ec40eed5b9d8720ab39236d33209fef35b2708311437d3cc5",
+      "bytes": 34604,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/hit_light.wav",
+      "categorized_path": "05_Audio/SFX/hit_light.wav",
+      "stored_path": "05_Audio/SFX/hit_light.wav",
+      "sha256": "717b820ac646425c4984f5484771cf00cc910a8295ebd1f166cc5288e0f92399",
+      "bytes": 19244,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/ko_accent.wav",
+      "categorized_path": "05_Audio/SFX/ko_accent.wav",
+      "stored_path": "05_Audio/SFX/ko_accent.wav",
+      "sha256": "8f8fa36389b097e043bc27159edd5f08cd4cee84d34201b7022c932fced5b311",
+      "bytes": 86444,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/land.wav",
+      "categorized_path": "05_Audio/SFX/land.wav",
+      "stored_path": "05_Audio/SFX/land.wav",
+      "sha256": "67eaefced395e6e9bda959b870c5624b87ce6e205676fdd3c641801ae0a3f838",
+      "bytes": 33644,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/parry.wav",
+      "categorized_path": "05_Audio/SFX/parry.wav",
+      "stored_path": "05_Audio/SFX/parry.wav",
+      "sha256": "c4acb2bff0de1272c9d05fde46397e6687f5e21616cd291e70273018c61c9159",
+      "bytes": 46124,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/roll.wav",
+      "categorized_path": "05_Audio/SFX/roll.wav",
+      "stored_path": "05_Audio/SFX/roll.wav",
+      "sha256": "b993d2838e1603ded459ae77269ffe799c8c6bb57fb1f01301a8c837bae4d5cc",
+      "bytes": 52844,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/step.wav",
+      "categorized_path": "05_Audio/SFX/step.wav",
+      "stored_path": "05_Audio/SFX/step.wav",
+      "sha256": "4db264245a003e933bd6688f66226ea2b28adb2013c90e8a80a5f44251778657",
+      "bytes": 14444,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/sword_draw.wav",
+      "categorized_path": "05_Audio/SFX/sword_draw.wav",
+      "stored_path": "05_Audio/SFX/sword_draw.wav",
+      "sha256": "fe23871ddab0b00bd99d5fe08190596d0870b7fc2c5cf29d10a4dbda9ce006bf",
+      "bytes": 36524,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/sword_heavy.wav",
+      "categorized_path": "05_Audio/SFX/sword_heavy.wav",
+      "stored_path": "05_Audio/SFX/sword_heavy.wav",
+      "sha256": "3e6dcf7355fabc4ade29eedc1251332e07a7d6bd60e8af72bac1492138143a0d",
+      "bytes": 42284,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/sword_light.wav",
+      "categorized_path": "05_Audio/SFX/sword_light.wav",
+      "stored_path": "05_Audio/SFX/sword_light.wav",
+      "sha256": "cdf4e0a4aba6d021d91df23fc5c36cfc551ee18b5ceaee1f0e69d8a9c5889923",
+      "bytes": 23084,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/sword_sheathe.wav",
+      "categorized_path": "05_Audio/SFX/sword_sheathe.wav",
+      "stored_path": "05_Audio/SFX/sword_sheathe.wav",
+      "sha256": "d76935c3345faeac42f6d2e7faae951c26fbc380f5e01e1bf718e3343646c07d",
+      "bytes": 28844,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/water_charge.wav",
+      "categorized_path": "05_Audio/SFX/water_charge.wav",
+      "stored_path": "05_Audio/SFX/water_charge.wav",
+      "sha256": "cd1930fa9cdeda6aff2b73d82266613d10b2ca34b22caf443911a135fe4252f9",
+      "bytes": 73964,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/water_impact.wav",
+      "categorized_path": "05_Audio/SFX/water_impact.wav",
+      "stored_path": "05_Audio/SFX/water_impact.wav",
+      "sha256": "aa2764be6809cda5fa145727a5bcf6e6d01fddb404ecbec5f9dcdc83d43f558b",
+      "bytes": 50924,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/audio/sfx/water_wheel.wav",
+      "categorized_path": "05_Audio/SFX/water_wheel.wav",
+      "stored_path": "05_Audio/SFX/water_wheel.wav",
+      "sha256": "55c21303c4203552ebc18b5c4daafd7e73c2d54edc608aef64f97e60b2d18152",
+      "bytes": 58604,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/body_parts.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/body_parts.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/body_parts.png",
+      "sha256": "037ecd72b609e8a8f7c265fed34787f30c6b0a7129ed742880d1c01362ed3aa6",
+      "bytes": 1824113,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/character.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/character.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/01_Master_Artwork/character_master.png",
+      "sha256": "7194f3d3b32718d736d7e1a38fdc8f5047aba09c6a86ba6a9a770d6a76be9d56",
+      "bytes": 1807967,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/combat.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/combat.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/combat.png",
+      "sha256": "6f10a733a6f0c2cee883eb610c88d6c5905eb56bd4c8580c57f22f05b963d62e",
+      "bytes": 2968343,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/defense.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/defense.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/defense.png",
+      "sha256": "fe9a41ec8ccdfff973ef50395761c7ea40cccbf85c4aadb036a52f7602d73ab4",
+      "bytes": 3141891,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/extras.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/extras.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/extras.png",
+      "sha256": "0a9f9222a1f1a8fec5afe384fdc7dfb1acea5bf676dfedcc74964e99142ffa85",
+      "bytes": 2951760,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/fighter_config.prototype.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/00_Existing_Assets/Tanjiro_prototype/fighter_config.prototype.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/00_Existing_Assets/Tanjiro_prototype/fighter_config.prototype.json",
+      "sha256": "c80e6d4d4f2a68e69a23742d646472e15afe7daf7e0e5e6dbbd8f5db503a41e6",
+      "bytes": 50557,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ko_fx.png",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Prototype/ko_fx.png",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Prototype/ko_fx.png",
+      "sha256": "e98ed6a2d08c6f01f4dffe8695c055e3312cab73134ce3baf8f84f22ff5b5084",
+      "bytes": 1067301,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/movement.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/movement.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/movement.png",
+      "sha256": "9056c5aacdb2963e612439b4fc432141e824e799b1f24ede0de1e02c90b3592a",
+      "bytes": 3068460,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/portrait.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/portrait.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/03_Portraits/portrait_determined.png",
+      "sha256": "b80c789588b9c36b1dad665d1e6227cb8fcaa5ada2029dd3fe746723c959d8c9",
+      "bytes": 2802053,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/prototype_manifest.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/00_Existing_Assets/Tanjiro_prototype/prototype_manifest.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/00_Existing_Assets/Tanjiro_prototype/prototype_manifest.json",
+      "sha256": "ad4623f6abfea1776e54c63a6a081d226871c7a85cbe80f1995bb52ab50c0b7c",
+      "bytes": 20408,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/reactions.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/reactions.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/reactions.png",
+      "sha256": "fba72ea4116606177263c555beae8956bbcdc26f0fa08c78c2d2be222018ef01",
+      "bytes": 3017079,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/far_earring.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/far_earring.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/far_earring.png",
+      "sha256": "bc8a3b2ebddbe87f2895a056ed145125e94f545a17b40d0b61797cd336a15962",
+      "bytes": 30237,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_foot.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_foot.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_foot.png",
+      "sha256": "8fc4e6b01e2d515268ad14333122f6d4d91246f11fa65f7cd63c370fc6127596",
+      "bytes": 31831,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_forearm.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_forearm.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_forearm.png",
+      "sha256": "55547a0f3183d10016922f8a9986c46572478dc66467d4cddaa2113c738bcf91",
+      "bytes": 40069,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_hair.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_hair.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_hair.png",
+      "sha256": "fc5920889ad573c199673cef3f9f40b8f4333880de428e9e6a719e291fb01749",
+      "bytes": 77899,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_hand.png",
+      "categorized_path": "01_Characters/Tanjiro/Pending_QA/Rig_And_Equipment/front_hand.png",
+      "stored_path": "01_Characters/Tanjiro/Pending_QA/Rig_And_Equipment/front_hand.png",
+      "sha256": "175719028317fa29515112ee2f18ff40ce7f26930592ade588e16137710ec9e8",
+      "bytes": 27573,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_haori.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_haori.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_haori.png",
+      "sha256": "4e8b18a1d7e20503607a9357472284ecef9b2f920e5e9140659493f07e71004d",
+      "bytes": 105131,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_shin.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_shin.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_shin.png",
+      "sha256": "c8ce2fc699f7e8d1c5f75374ceb8dc42439f132040f0b9ae5ecb892b28ee100c",
+      "bytes": 56153,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_sleeve.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_sleeve.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_sleeve.png",
+      "sha256": "3fd9bb31edc47e6e7084ba5b11f0f38c92734bbddd40691bda2d6ea58a1107b8",
+      "bytes": 67056,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_thigh.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_thigh.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_thigh.png",
+      "sha256": "ca066a9664934ca42b9133da61b568a558441355fd503832fba5978ee3d9dca2",
+      "bytes": 83100,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/front_upper_arm.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_upper_arm.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/front_upper_arm.png",
+      "sha256": "56a3568483e3fa88e35d3a3b6d12cb51f4d735c350cbf93ac0c3b8eb9392aa36",
+      "bytes": 42974,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/haori_torso.png",
+      "categorized_path": "01_Characters/Tanjiro/Pending_QA/Rig_And_Equipment/haori_torso.png",
+      "stored_path": "01_Characters/Tanjiro/Pending_QA/Rig_And_Equipment/haori_torso.png",
+      "sha256": "9d9202459aafb62a6f74aeebbdc9eb7a76267a128f2557e431135a67a3cef3ee",
+      "bytes": 102485,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/head.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/head.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/head.png",
+      "sha256": "fbd6481f4a96cc7200978dac6781fdbe7660dc000e35c28e34d48891305ff80d",
+      "bytes": 69925,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/katana.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/katana.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/katana.png",
+      "sha256": "b1a705e618f5a82891bd977e6811976d64f6d39ea5df239fd4c48b26186a6f4f",
+      "bytes": 35464,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/lower_torso.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/lower_torso.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/lower_torso.png",
+      "sha256": "fc6080263b22836a848dcfce774955b60a1ca4ec48a86e2a7a24bbd704dad38b",
+      "bytes": 68377,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/near_earring.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/near_earring.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/near_earring.png",
+      "sha256": "682ee8a2ae044dda8f6a009cd00e8793eba506c89a7b316bbda254334247befe",
+      "bytes": 30150,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/neck.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/neck.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/neck.png",
+      "sha256": "cd507d8167b37b74ce6315674c780283ceb955e44bccb25feff576c9087475b5",
+      "bytes": 35644,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/pelvis.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/pelvis.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/pelvis.png",
+      "sha256": "7800fe6d3844a073e5efa1c60c4890b4a42fd94a13a5e4a47570279404724ec5",
+      "bytes": 68942,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_foot.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_foot.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_foot.png",
+      "sha256": "95c62ab0a06b659bfc62117477aeceed4d5f371f4d843607f593b7909173ec5a",
+      "bytes": 39236,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_forearm.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_forearm.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_forearm.png",
+      "sha256": "ce3b9f69858853a68bd8da7a5ff3ba782dbb39826a868918ff2a0a09903a36eb",
+      "bytes": 36038,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_hair.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_hair.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_hair.png",
+      "sha256": "fc7033afc3430703ab1c24c2cbf509bc917de6d71225382015ef96ccb6d6e0c8",
+      "bytes": 86210,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_hand.png",
+      "categorized_path": "01_Characters/Tanjiro/Pending_QA/Rig_And_Equipment/rear_hand.png",
+      "stored_path": "01_Characters/Tanjiro/Pending_QA/Rig_And_Equipment/rear_hand.png",
+      "sha256": "7975abb98e08dc08d195b359b6bfba5676d2bd206bab3cf98ed8987b7f51a9b4",
+      "bytes": 27484,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_haori.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_haori.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_haori.png",
+      "sha256": "59a10352fa66331a16f9044a14b551449edef8c02a8768c8133e42926c5a990c",
+      "bytes": 104753,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_shin.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_shin.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_shin.png",
+      "sha256": "c231a59d4c6926de7b144df513c65651cc66ae722b3467e19a852325dd56e8cc",
+      "bytes": 61460,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_sleeve.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_sleeve.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_sleeve.png",
+      "sha256": "45bbac20abeb8b0d106ccad96518d3e9a1eaef00560f30261ad954cc50c3730b",
+      "bytes": 61321,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_thigh.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_thigh.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_thigh.png",
+      "sha256": "97777ab50e5ee0430498743505b3854ff4192e7f76017af0cf876bb68e2187f4",
+      "bytes": 84745,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/rear_upper_arm.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_upper_arm.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/rear_upper_arm.png",
+      "sha256": "8df64dd334711cee4302dfe7d6618446c344097fe64fd667a64c3ef19c3f94b0",
+      "bytes": 38937,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/scabbard.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/scabbard.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/scabbard.png",
+      "sha256": "6cd836c7ed14ee1865e379600602204c16188d860c77981e0039e5a7616cb5f0",
+      "bytes": 34369,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/spare_open_hand.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/spare_open_hand.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/spare_open_hand.png",
+      "sha256": "36fc326bc778ddfc03fc2061a71912b5d0955aee891882d41f345fbf2dafed6d",
+      "bytes": 38182,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/upper_torso.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/upper_torso.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/upper_torso.png",
+      "sha256": "8956e4c94f3ac859b3a91da984170e2e8b57902d17f680a6d37fc706da39467e",
+      "bytes": 93456,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts/white_belt.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/white_belt.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/Rig_And_Equipment/white_belt.png",
+      "sha256": "0863bc1440f63c26e3729540a11f9246dae0e48778eb31daf1d5331abd75daac",
+      "bytes": 31966,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/rig_parts.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/00_Existing_Assets/Tanjiro_prototype/rig_parts.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/00_Existing_Assets/Tanjiro_prototype/rig_parts.json",
+      "sha256": "c308ed918660d5a0bb7957d5d97aee35a9f09f172d6a90fd07f729de3efb0ed2",
+      "bytes": 7586,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/shared_fx.png",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Prototype/shared_fx.png",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Prototype/shared_fx.png",
+      "sha256": "c23b9e60c5721bfaffce18a313d1a454abaae9b59931b60da48cdce89bebac8e",
+      "bytes": 1455514,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/special_hinokami_fx.png",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Prototype/special_hinokami_fx.png",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Prototype/special_hinokami_fx.png",
+      "sha256": "668546da6aecc3526f7bda870a9b0fe5bdee7590e74acefd3f0396dfd4cc1bee",
+      "bytes": 2863236,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/special_poses.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/special_poses.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/special_poses.png",
+      "sha256": "bc004a281ab0c5fa3b26688f17dcc83d9ac82cbe07e9bc9305575b4f73fe51fd",
+      "bytes": 3075524,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/special_water_fx.png",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Prototype/special_water_fx.png",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Prototype/special_water_fx.png",
+      "sha256": "9e4ae517142671d64e77e00ee5030ac4eb5134bc567be0c915290428ec366c9f",
+      "bytes": 2601689,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/constant_flux.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/constant_flux.png",
+      "stored_path": "04_UI/Tanjiro/Prototype/constant_flux.png",
+      "sha256": "4c0de3d51fbf0e73d727a70196045c2be71856e356ab4a662f314c7e12bc92f9",
+      "bytes": 18222,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/flowing_dance.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/flowing_dance.png",
+      "stored_path": "04_UI/Tanjiro/Prototype/flowing_dance.png",
+      "sha256": "6bf73d56b85794912ccbe76d774d4b19767b2c936f4c8afc5242787bd0ae2635",
+      "bytes": 14037,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/hinokami_kagura_dance.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/hinokami_kagura_dance.png",
+      "stored_path": "04_UI/Tanjiro/Prototype/hinokami_kagura_dance.png",
+      "sha256": "76c3599c404548ec102eec39ce71df5bab9fd888e2e3865dcf6b9de44772d532",
+      "bytes": 17140,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/hud_portrait.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/hud_portrait.png",
+      "stored_path": "04_UI/Tanjiro/Approved/hud_portrait.png",
+      "sha256": "da493c083a611eb16521ef713fb5c6b379ce9e8b2a9c83a7f4a5cec215c37cf0",
+      "bytes": 48944,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/ultimate_emblem.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/ultimate_emblem.png",
+      "stored_path": "04_UI/Tanjiro/Prototype/ultimate_emblem.png",
+      "sha256": "db127c86eb5a01965be15bdb93b2ea8991fb33dd2b1f5957a5e8158d64c39886",
+      "bytes": 23564,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/water_surface_slash.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/water_surface_slash.png",
+      "stored_path": "04_UI/Tanjiro/Prototype/water_surface_slash.png",
+      "sha256": "797c6acdd7967f3825956d42939afb485f00ff9abb8249608af840131d6ff0f6",
+      "bytes": 17062,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/ui/water_wheel.png",
+      "categorized_path": "04_UI/Tanjiro/Prototype/water_wheel.png",
+      "stored_path": "04_UI/Tanjiro/Prototype/water_wheel.png",
+      "sha256": "0b9b44b6d0c3038615ed9e6a674cc97e467efc7d3c7949c0d6d030b512cc1a00",
+      "bytes": 21249,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/00_Existing_Assets/Tanjiro_prototype/walk_forward_detail.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Original_Sheets/walk_forward_detail.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Standalone_Walk/Tanjiro_Walk_High_Detail.png",
+      "sha256": "7576a89fbe8ea2e9b6b5e6e90840be69dea2dd633cead67eb76e4e6beceb6264",
+      "bytes": 3100030,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/01_Master_Artwork/character_master.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/01_Master_Artwork/character_master.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/01_Master_Artwork/character_master.png",
+      "sha256": "7194f3d3b32718d736d7e1a38fdc8f5047aba09c6a86ba6a9a770d6a76be9d56",
+      "bytes": 1807967,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/03_Portraits/portrait_determined.png",
+      "categorized_path": "01_Characters/Tanjiro/Approved/03_Portraits/portrait_determined.png",
+      "stored_path": "01_Characters/Tanjiro/Approved/03_Portraits/portrait_determined.png",
+      "sha256": "b80c789588b9c36b1dad665d1e6227cb8fcaa5ada2029dd3fe746723c959d8c9",
+      "bytes": 2802053,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/05_Platforming/ledge_grab.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Platforming/ledge_grab.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Platforming/ledge_grab.png",
+      "sha256": "19c63d403c7e51ff5aad67711e95308ecb2fb3b6224beff069586c5039445b03",
+      "bytes": 823409,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/05_Platforming/ledge_hang.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Platforming/ledge_hang.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Platforming/ledge_hang.png",
+      "sha256": "010bf2f4e6e0acddaf424a2838bc66e4eabf3711c3e0836dcc1057d1be170a7d",
+      "bytes": 1911994,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/05_Platforming/ledge_pull_up.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Platforming/ledge_pull_up.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Platforming/ledge_pull_up.png",
+      "sha256": "35fedbc4c822d1c388980d96e31b11b8921eada6d6a2c6aa14df94209757bd15",
+      "bytes": 1812914,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/16_UI_Assets/Portraits/hud_portrait.png",
+      "categorized_path": "04_UI/Tanjiro/Approved/hud_portrait.png",
+      "stored_path": "04_UI/Tanjiro/Approved/hud_portrait.png",
+      "sha256": "da493c083a611eb16521ef713fb5c6b379ce9e8b2a9c83a7f4a5cec215c37cf0",
+      "bytes": 48944,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__airborne.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__airborne.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__airborne.webp",
+      "sha256": "1377f49c2cb9c709217ca9e32637273f35a08f509e498e6d513689cc3a204bb0",
+      "bytes": 251248,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__combo_finisher.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__combo_finisher.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__combo_finisher.webp",
+      "sha256": "27aeb628f070c50562657a58e428937648ccab6bc2feddc2e37388918f50a5e1",
+      "bytes": 259858,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__heavy.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__heavy.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__heavy.webp",
+      "sha256": "ada1b59a28e9c7dddf591dbd6ace83c37c152bb03a2305f2bb295641a6d758c3",
+      "bytes": 255716,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__kick.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__kick.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__kick.webp",
+      "sha256": "f74155c1df9f68b6eac3e558c43106e570640263bbf40b311cd847a9fcee91b7",
+      "bytes": 268394,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__light_1.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__light_1.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__light_1.webp",
+      "sha256": "2b5fe060e0b43d1e0974adda19c87f5b4d3b746cee3fa710e21ec7ef8fd04087",
+      "bytes": 254354,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__light_2.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__light_2.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__light_2.webp",
+      "sha256": "ab40e8d8bdec4d8c76248b63f6ad6db5b2a8551bb81fef5917aa6d218ccf467b",
+      "bytes": 254172,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__low.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__low.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__low.webp",
+      "sha256": "f365c721aee4b8cbbafa6e1d1dbeef8644f23f0f0f011f0cd156e0f52c5c395a",
+      "bytes": 241266,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/combat__rising.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__rising.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/combat__rising.webp",
+      "sha256": "e5627d4894cdee147e49e151d020183b54f485db94bb34765c2f62220306c5b9",
+      "bytes": 245182,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__back_dodge.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__back_dodge.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__back_dodge.webp",
+      "sha256": "da0713b5d509ac5b25b016a051e6ecc54761af0411f66b45c15cadecce56b9e3",
+      "bytes": 273298,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__counterattack.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__counterattack.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__counterattack.webp",
+      "sha256": "bb7176ba4ecaa95e2b80e3b6e1b854622d6809d3109335df2f4af9fec28015bc",
+      "bytes": 275454,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__crouching_guard.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__crouching_guard.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__crouching_guard.webp",
+      "sha256": "8bd309c07e8929ae32c75dcc4eec6352637214aec643366f0c1bb54b39f4f70d",
+      "bytes": 252930,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__forward_roll.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__forward_roll.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__forward_roll.webp",
+      "sha256": "24e0a6373c28889747f3b47d79703b246476c89f55e4f0e146573b83597af00a",
+      "bytes": 249626,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__guard_break.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__guard_break.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__guard_break.webp",
+      "sha256": "eb58cc647febcbd8f2d5182d05afb4c300c7e0dbb68585faf3c11b74b6f42bd1",
+      "bytes": 296468,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__parry.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__parry.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__parry.webp",
+      "sha256": "310633195833cf48d5e1175458fcbd6e0c00b09918fc28f59d1b5b3e898c23c7",
+      "bytes": 265570,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__stagger_recovery.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__stagger_recovery.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__stagger_recovery.webp",
+      "sha256": "1126d952a09b54ce3ebd077f1ac65a3c0307dd3169115ad14107a3452d457951",
+      "bytes": 273682,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/defense__standing_guard.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__standing_guard.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/defense__standing_guard.webp",
+      "sha256": "ad8d78daf67dd06a951577c4f1c8a58ad062cf9a691bb34e66f9649a6585c304",
+      "bytes": 269574,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__breathing_charge.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__breathing_charge.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__breathing_charge.webp",
+      "sha256": "1ee34ac2d02e15c08526480d9dbf0047a71aeed2223c3e221350accf64e5e0b9",
+      "bytes": 230664,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__charge_interrupted.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__charge_interrupted.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__charge_interrupted.webp",
+      "sha256": "165526df82847342f31d8666c72be23291dbcec9726bef57ef3a517cecc9c082",
+      "bytes": 269722,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__entrance.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__entrance.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__entrance.webp",
+      "sha256": "b1f8693e4a216f9a571c264978016505ffc25e8638420061d303fafcd5109ced",
+      "bytes": 240014,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__sprint_stop.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__sprint_stop.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__sprint_stop.webp",
+      "sha256": "7a47570deecffab75362e1ac44cb75ad6b8d77a6df1805771d950c56fae6a65c",
+      "bytes": 277114,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__sword_draw.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__sword_draw.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__sword_draw.webp",
+      "sha256": "dda3926e705131a45aa807c41410f3af85fd3cfa17ac8a2fb06f814b26297937",
+      "bytes": 249202,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__sword_sheathe.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__sword_sheathe.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__sword_sheathe.webp",
+      "sha256": "b0f8c9625882d07f58922ed934f1d2b2b0a1484c1a543f3a1b19677402ae5f35",
+      "bytes": 265530,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__turn_prep.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__turn_prep.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__turn_prep.webp",
+      "sha256": "56091ab874b8ed2bb7b6b4d5eba0b33bc4ff087cf019697f87146fcb9d6d639b",
+      "bytes": 274540,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/extras__victory_bow.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__victory_bow.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/extras__victory_bow.webp",
+      "sha256": "e104ad853507aafdf5063e24c3e188ff78a9a0542d982fec6d8d8120691778f8",
+      "bytes": 239116,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__crouch_and_rise.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__crouch_and_rise.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__crouch_and_rise.webp",
+      "sha256": "c436c48a656423efa3db04de7725c3395dfccbbf81ded4c34068067d43bf1e89",
+      "bytes": 252682,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__dash.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__dash.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__dash.webp",
+      "sha256": "7bf8e2c3fa2f6a9049c230c50c67228d0ad2c7c8e3f6e58594761be139840aa9",
+      "bytes": 289304,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__fall_and_land.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__fall_and_land.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__fall_and_land.webp",
+      "sha256": "7c537ee0df02d9c74b7d744e08f8330157d25bee37246fb177b1f89577418b0a",
+      "bytes": 263146,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__idle.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__idle.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__idle.webp",
+      "sha256": "870e273b46cdb59593e302511ec460a7c91cf8ff1e492982ff41efc801f2ab27",
+      "bytes": 258162,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__jump.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__jump.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__jump.webp",
+      "sha256": "5d26518345f4e005366c1081d63dad012a09f25d98e58c27f1be0a8fb714c006",
+      "bytes": 267580,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__run.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__run.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__run.webp",
+      "sha256": "5f4b065a99b36e21f4e5fe7ae012b461d3a11656d70b3f3f5688a4220b3fe842",
+      "bytes": 266200,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__walk_backward.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__walk_backward.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__walk_backward.webp",
+      "sha256": "84821420f97c1ff3e0d83d73b71e2fe72163e96900bdb0b658fb284e686262f8",
+      "bytes": 266814,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/movement__walk_forward.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__walk_forward.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/movement__walk_forward.webp",
+      "sha256": "d2509ec458d051818e1f36f18d1fe104220cfc8db1d4c64fcd4f9fa2cf2f2990",
+      "bytes": 250594,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__airborne_knockback.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__airborne_knockback.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__airborne_knockback.webp",
+      "sha256": "c05fe46818ae0ba3e314ccf5b73a8888f1dce2928835c1160e98b1b6cf674316",
+      "bytes": 282144,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__defeat.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__defeat.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__defeat.webp",
+      "sha256": "9e6a10abcdbb71ede362ae9d09a1a65227ffe1608c75556543d3ea3dad3d8479",
+      "bytes": 201664,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__exhausted_idle.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__exhausted_idle.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__exhausted_idle.webp",
+      "sha256": "cf542623828ca84cd741193050e60fddf94a07ae58b8e7d3921d16391dd553b1",
+      "bytes": 259918,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__get_up.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__get_up.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__get_up.webp",
+      "sha256": "14c39b772857736c121b8a80537a55b48ee392060660eb3fc441eb35619cc69c",
+      "bytes": 245156,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__heavy_hit.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__heavy_hit.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__heavy_hit.webp",
+      "sha256": "776a2dee0b0485702651f431c7c2249e526f2ad5ac8940b67bc54e2e76711813",
+      "bytes": 298968,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__knockdown.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__knockdown.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__knockdown.webp",
+      "sha256": "ce0c88ada0a16ffe2c191c5a3d47b0e02f1a230ce3696015e872f995c18251d7",
+      "bytes": 240382,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__light_hit.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__light_hit.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__light_hit.webp",
+      "sha256": "383c250d01708e5a16d5d622b65d68140c71f13e5da3bb1b6cff8bdc375a538f",
+      "bytes": 278484,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/reactions__victory.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__victory.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/reactions__victory.webp",
+      "sha256": "6111894491324664b2f1f5a2010bb71e557063f9174f3f9080c5655d3f868f8b",
+      "bytes": 267294,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__block_spark.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__block_spark.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__block_spark.webp",
+      "sha256": "556506b6920855f79e6d1e4cfe892652612c04e3f3ac62e935245273503e6e21",
+      "bytes": 100710,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__dash_dust.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__dash_dust.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__dash_dust.webp",
+      "sha256": "a2080c16297a62434dec4fe6d1694b87ce72463e6918d559672b8d85fb5237a6",
+      "bytes": 84010,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__guard_break.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__guard_break.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__guard_break.webp",
+      "sha256": "1a0de823a9729b98b415155a5e30859c5ad91fa5a48056fa065e5698397384b5",
+      "bytes": 145304,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__heavy_hit.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__heavy_hit.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__heavy_hit.webp",
+      "sha256": "6e8f415fce80e61479182a02f3cb8b3c8351ff75c20dfddce09171a3d7ec4165",
+      "bytes": 199688,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__landing_dust.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__landing_dust.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__landing_dust.webp",
+      "sha256": "6256dbccbe030abf1baa90fb5ee4c52cc8c6e8aa5fa0c283e49532e680f1a662",
+      "bytes": 86398,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__light_hit.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__light_hit.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__light_hit.webp",
+      "sha256": "d01efd195b5f261b8a08d290d9e20764c807346b68238ec9b280477a82f89c35",
+      "bytes": 108932,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__neutral_arc.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__neutral_arc.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__neutral_arc.webp",
+      "sha256": "0cf53f9a04612b774989c08bc333cb0d103c00f861d0be9194750f90b97e482b",
+      "bytes": 73002,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/shared_fx__parry_flash.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__parry_flash.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/shared_fx__parry_flash.webp",
+      "sha256": "6bc990968f59dfd88cdfe480b812f721cdeb614fab6d3390080d8249441c6fc3",
+      "bytes": 185564,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__crescent_buildup.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__crescent_buildup.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__crescent_buildup.webp",
+      "sha256": "b8cbd7c10ddd3d0a6352906c936eb54ad5654cd50279c2fd9c8e28e8c4678498",
+      "bytes": 264106,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__fallout_sparks.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__fallout_sparks.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__fallout_sparks.webp",
+      "sha256": "189610128ce500d7532a3942eb13e6c24a81ecd3745f5e6a276de1a17129a4c8",
+      "bytes": 221938,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__final_wisps.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__final_wisps.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__final_wisps.webp",
+      "sha256": "b8dc81719f98d3250f5b5cca07965f9aaa98e6e965301ea0d6ec01bf751e3e56",
+      "bytes": 62798,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__follow_through.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__follow_through.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__follow_through.webp",
+      "sha256": "4b7d26038974148558a349a4c61aa8e809df3f581c5d69bdee22c7592996d99d",
+      "bytes": 387164,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__gathering_sparks.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__gathering_sparks.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__gathering_sparks.webp",
+      "sha256": "12eb7a5874227a80fa105cfa6daf275c73daa5bac05c46b616f62ac63a0e8913",
+      "bytes": 326898,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__ignition_arc.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__ignition_arc.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__ignition_arc.webp",
+      "sha256": "73ebd7484bde42c590454f77440ce7e33b397b1dbe90607097aa6411965e7d32",
+      "bytes": 230062,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__impact_bloom.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__impact_bloom.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__impact_bloom.webp",
+      "sha256": "eb0a0e43de8ef55a8389aacab4abde45c804297d9dd79757fd04f3027f26df34",
+      "bytes": 412428,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_hinokami_fx__trail_dissipate.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__trail_dissipate.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_hinokami_fx__trail_dissipate.webp",
+      "sha256": "e9a780030a204644b63c3bdcd8f59604610da2fa5909c7e47c8e1d5f91df7d8e",
+      "bytes": 324642,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__constant_flux_charge.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__constant_flux_charge.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__constant_flux_charge.webp",
+      "sha256": "a8d00b961276abc64c58ad9f6564ff44fee899c1b5d0175bb3be20ef94e5c6d4",
+      "bytes": 276462,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__constant_flux_finish.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__constant_flux_finish.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__constant_flux_finish.webp",
+      "sha256": "8c82e2db185c4cc3764075d23e077b65f24214204b735bfdacfdc9308528adee",
+      "bytes": 268066,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__flowing_dance.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__flowing_dance.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__flowing_dance.webp",
+      "sha256": "7d649157a9aae2f8c255359c4c63be571e9c5ed379b787ae28a0806882085c67",
+      "bytes": 260618,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__hinokami_dance_release.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__hinokami_dance_release.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__hinokami_dance_release.webp",
+      "sha256": "e599ef21e480b1f94203ed4d2809349796b62affc1d1dd0e4b9c0f99dd86ad90",
+      "bytes": 269132,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__hinokami_dance_windup.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__hinokami_dance_windup.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__hinokami_dance_windup.webp",
+      "sha256": "3014f006830d02eddf916f7f597c600a8d8c3599adf507615508d13b64bdbfb1",
+      "bytes": 267640,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__water_ready.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__water_ready.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__water_ready.webp",
+      "sha256": "ac25e496c6fa83685a77e5e22d2d718307adaf9b1d44108b1319417853797894",
+      "bytes": 255502,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__water_surface_slash.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__water_surface_slash.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__water_surface_slash.webp",
+      "sha256": "978632f1a11e178e97c1975a5bb33813b105fab183a14c7a5d67fd75a159416a",
+      "bytes": 257332,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_poses__water_wheel.webp",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__water_wheel.webp",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Runtime_Animations/special_poses__water_wheel.webp",
+      "sha256": "8522ab6eb33989abf5a2c10bf40bb5c82a06fe83f17b59c01890430bc08bd677",
+      "bytes": 255064,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__constant_flux_charge.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__constant_flux_charge.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__constant_flux_charge.webp",
+      "sha256": "1dc6db4a4bde6b1b22642ba4e2bf996ade9f31cf5cc9503d3b0108420c720675",
+      "bytes": 393308,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__constant_flux_rush.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__constant_flux_rush.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__constant_flux_rush.webp",
+      "sha256": "2ee3a745f09dc0b743dd716a072580b88b3c5d37ecb92458f0199bd91680c479",
+      "bytes": 325246,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__dissipate.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__dissipate.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__dissipate.webp",
+      "sha256": "84f13fa205f17e95552d20949a4a92093028e39b22d4331e35bc7957f9d049f5",
+      "bytes": 40104,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__droplets_charge.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__droplets_charge.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__droplets_charge.webp",
+      "sha256": "cee056ab76ed99f5c507951fb8179b70441d9ce23cf05dfe2b9e7c48f8a81869",
+      "bytes": 233942,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__flowing_dance.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__flowing_dance.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__flowing_dance.webp",
+      "sha256": "0a0b0cfa2ab2e2fc51c9d01df19f3a48714318b59ae36f82ab5b652b9174e198",
+      "bytes": 186312,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__impact_splash.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__impact_splash.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__impact_splash.webp",
+      "sha256": "175161cc912b52af7fa8a0be8a9fdd30eb1a2defcdba042563a5dcffc15932c0",
+      "bytes": 159068,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__water_surface_slash.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__water_surface_slash.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__water_surface_slash.webp",
+      "sha256": "fe52c2db51cd2ef8c824420d2b28ab05bf76f9deddd57d83bc53f8243adf9370",
+      "bytes": 108872,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/17_Runtime_Optimized/special_water_fx__water_wheel.webp",
+      "categorized_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__water_wheel.webp",
+      "stored_path": "03_Props_and_VFX/Tanjiro/Runtime_Prototypes/special_water_fx__water_wheel.webp",
+      "sha256": "a226ac67862adb3591026ecaf3cc857deabc7cc129e3a44159079381f4429f42",
+      "bytes": 319518,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/18_Animation_Metadata/texture_memory.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/18_Animation_Metadata/texture_memory.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/18_Animation_Metadata/texture_memory.json",
+      "sha256": "339af148de64643fbc998e5759e1779e9e657f2176e3fbbbabc93ceccdf957b0",
+      "bytes": 10438,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/combat__heavy.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/combat__heavy.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/combat__heavy.gif",
+      "sha256": "a73cef83b88f6cb44da722ed76ccec9753dcc889922046f1ab1638d78353658b",
+      "bytes": 90408,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/combat__light_1.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/combat__light_1.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/combat__light_1.gif",
+      "sha256": "c39a10ba457d3602933825ed38a10c46064bbccd73b2a6aa456107841d367e19",
+      "bytes": 89658,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/defense__back_dodge.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/defense__back_dodge.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/defense__back_dodge.gif",
+      "sha256": "e1eec73b3819b2a2f1d77d99ece435eb7a6f3d0dd147bb1621af96a2096f06e3",
+      "bytes": 96485,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/ledge_grab.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_grab.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_grab.gif",
+      "sha256": "d0ca21e70b598429dbc655454cb2a328704ddd26d4c9e02d3f9c8aa6d130b68f",
+      "bytes": 181295,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/ledge_grab_alpha_preview.png",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_grab_alpha_preview.png",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_grab_alpha_preview.png",
+      "sha256": "d03acc451e3f4b4fe5e1c09704adf530bbd8336d07d2d5264fa321908e8beba6",
+      "bytes": 198070,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/ledge_grab_gpt_preview.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_grab_gpt_preview.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_grab_gpt_preview.gif",
+      "sha256": "49dfc651003610e3cc3b3395cc4f0c7ebf976b4f678d5f32ff7062cbff1b0396",
+      "bytes": 187008,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/ledge_hang.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_hang.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_hang.gif",
+      "sha256": "4ec89a6040fd910f52755c0e0b73938d5d226bf5edb6488de7f31333ef6bc00a",
+      "bytes": 231012,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/ledge_pull_up.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_pull_up.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/ledge_pull_up.gif",
+      "sha256": "efed267044d38eb5d22ae02ad592cdcd83365f6b3b88d44e4125ebd8e961e7c6",
+      "bytes": 213151,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/movement__idle.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__idle.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__idle.gif",
+      "sha256": "c9d455940a63f7f91fafc9a1b5e9f0b140ff1a00fd1013987aa3eccf267f9a85",
+      "bytes": 94282,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/movement__jump.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__jump.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__jump.gif",
+      "sha256": "38fd8fcca3f2e48e2d9c3ebf30747ffafac95488ec55bd3dfc4b7da76df9485c",
+      "bytes": 93316,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/movement__run.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__run.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__run.gif",
+      "sha256": "6140c95a6f0485857490f5ecade3d352014529c74683994ca4f241fca8faf8cf",
+      "bytes": 92719,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/movement__walk_forward.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__walk_forward.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/movement__walk_forward.gif",
+      "sha256": "90d656de29670c4a44ddb071856dfda9605e8e7215faab028702c721c00dbe07",
+      "bytes": 92012,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/reactions__victory.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/reactions__victory.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/reactions__victory.gif",
+      "sha256": "92f9b1001bc029258a9286ae9579ae8852341bbefc9b483edcf18dd073c0458d",
+      "bytes": 94677,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/special_poses__hinokami_dance_release.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/special_poses__hinokami_dance_release.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/special_poses__hinokami_dance_release.gif",
+      "sha256": "c67573cc1a59f771fe1657469e8e05c573db4e7d449ec3a31c959419e692e6ce",
+      "bytes": 92957,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/special_poses__water_surface_slash.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/special_poses__water_surface_slash.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/special_poses__water_surface_slash.gif",
+      "sha256": "1a90a55e89b94e48a69821a5749d403227407984cedf8e0c15c386392c70c894",
+      "bytes": 90916,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/19_QA_Previews/special_water_fx__water_surface_slash.gif",
+      "categorized_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/special_water_fx__water_surface_slash.gif",
+      "stored_path": "06_QA_Manifests/Tanjiro/19_QA_Previews/special_water_fx__water_surface_slash.gif",
+      "sha256": "c851315e6557728bdea2e3fac00bacb4bcb9a0dfbaa5d788bf3daecef16b4aa8",
+      "bytes": 48192,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/01_EXISTING_ASSET_AUDIT.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/01_EXISTING_ASSET_AUDIT.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/01_EXISTING_ASSET_AUDIT.md",
+      "sha256": "4fcb8e6f300b2be42395dce7da95c33e20f0f32b62c2298fbcba240390b2705f",
+      "bytes": 339,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/02_GENERATED_ASSETS.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/02_GENERATED_ASSETS.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/02_GENERATED_ASSETS.md",
+      "sha256": "8dd087ffc1c55aa1b93d95b54bcdcf67bd675e8f871b0d778571182a0e3e1bf1",
+      "bytes": 90,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/03_CORRECTED_ASSETS.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/03_CORRECTED_ASSETS.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/03_CORRECTED_ASSETS.md",
+      "sha256": "7350f88f144802b5f26b14bf69c0b82da2d92c56584b02155ee813e02185ecb3",
+      "bytes": 198,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/04_MISSING_ASSETS.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/04_MISSING_ASSETS.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/04_MISSING_ASSETS.md",
+      "sha256": "6110facb1de75f19117f8ddc0a02d1b4df566d8f682c086888bbb86ffe59abc9",
+      "bytes": 5271,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/05_ANIMATION_QA.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/05_ANIMATION_QA.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/05_ANIMATION_QA.md",
+      "sha256": "e2a830115fa3db0772871dcfa319d7e21e2a74fce58fbb54cd3eea4720bf1643",
+      "bytes": 258,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/06_TRANSPARENCY_REPORT.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/06_TRANSPARENCY_REPORT.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/06_TRANSPARENCY_REPORT.md",
+      "sha256": "8c7d4a0201523639758817f33593a8a76b42a827fc296a1bd9a90150bb2b2f75",
+      "bytes": 152,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/07_MOBILE_OPTIMIZATION.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/07_MOBILE_OPTIMIZATION.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/07_MOBILE_OPTIMIZATION.md",
+      "sha256": "649e595152388dd7aea8c74dee3805fe14ee96684ea9ad441fcfb4b320145068",
+      "bytes": 294,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/08_KNOWN_ISSUES.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/08_KNOWN_ISSUES.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/08_KNOWN_ISSUES.md",
+      "sha256": "bc9e265eaf0394c02131e2ba1470a705195107de63676ce48d01d5d5e4d4147b",
+      "bytes": 415,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/09_FINAL_ASSET_MANIFEST.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/09_FINAL_ASSET_MANIFEST.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/09_FINAL_ASSET_MANIFEST.md",
+      "sha256": "b428dc70c63f05bf2c962959f117ad4c8b14f3775fae1a270fbfa870d6768ca1",
+      "bytes": 149,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/10_INTEGRATION_GUIDE.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/10_INTEGRATION_GUIDE.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/10_INTEGRATION_GUIDE.md",
+      "sha256": "eb91afaa580ab64047bbae7d912b076fbe2eab2bff76143f5b15a98549dd2698",
+      "bytes": 329,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/ladder_climb_up_technical_check.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ladder_climb_up_technical_check.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ladder_climb_up_technical_check.json",
+      "sha256": "bb4fe1de74bcd8f83dfc48befddfa182cbacedd0188276bcfb104d7f3e6272fa",
+      "bytes": 1855,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/ledge_grab_image_model_test.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ledge_grab_image_model_test.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ledge_grab_image_model_test.json",
+      "sha256": "d5f803a1c676548e41e47389ff085b66e003b57b3ebfc75b86298ee07978f5ce",
+      "bytes": 1751,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/ledge_hang_technical_check.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ledge_hang_technical_check.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ledge_hang_technical_check.json",
+      "sha256": "21e96523b6970718c798de4ebf09fbbfb4bdf4ddd00aab38331ef26c5f8898a2",
+      "bytes": 1078,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/20_QA_Reports/ledge_pull_up_technical_check.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ledge_pull_up_technical_check.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/20_QA_Reports/ledge_pull_up_technical_check.json",
+      "sha256": "b715a6209b9e659a029604f2ae4c6ff31143fade5c86498ab95ea4be09c82a49",
+      "bytes": 1126,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/PROGRESS_CHECKPOINT.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/PROGRESS_CHECKPOINT.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/PROGRESS_CHECKPOINT.md",
+      "sha256": "b801ff2bbba78aacc5e13ec5ad573fa90ae0857f7db16bd8c23eaf8ab886b051",
+      "bytes": 990,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/README.md",
+      "categorized_path": "06_QA_Manifests/Tanjiro/README.md",
+      "stored_path": "06_QA_Manifests/Tanjiro/README.md",
+      "sha256": "f7b680eec214602adbe6803ff24b72dbfc4a2e5c020a56ea9ae7dd2341503f9c",
+      "bytes": 450,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/Tanjiro_QA.html",
+      "categorized_path": "06_QA_Manifests/Tanjiro/Tanjiro_QA.html",
+      "stored_path": "06_QA_Manifests/Tanjiro/Tanjiro_QA.html",
+      "sha256": "f5ed1255e95fbb2027e962b0c4c1e7d1c763fc0000d388a2c6228c83c0906633",
+      "bytes": 2912687,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/animations.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/animations.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/animations.json",
+      "sha256": "75c399fe3c82e0c636bea051c6fde1d28c7d11f340b50a251f1114742fa0d89e",
+      "bytes": 256339,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/asset_checklist.csv",
+      "categorized_path": "06_QA_Manifests/Tanjiro/asset_checklist.csv",
+      "stored_path": "06_QA_Manifests/Tanjiro/asset_checklist.csv",
+      "sha256": "4dab7b2f312f884823f975d283dcd1c5a0e92a6859625878b67d8ea77e2b1ad8",
+      "bytes": 53259,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/audit_summary.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/audit_summary.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/audit_summary.json",
+      "sha256": "083fc5ca4e260ed6aed306b5619ad916fd98feea409f66c15115c2ea9f0dae7a",
+      "bytes": 354,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Tanjiro_Character_Pack_QA.zip",
+      "original_path": "Tanjiro_Character_Pack_QA/manifest.json",
+      "categorized_path": "06_QA_Manifests/Tanjiro/manifest.json",
+      "stored_path": "06_QA_Manifests/Tanjiro/manifest.json",
+      "sha256": "c07c2d0f03faed12e63c2e3a281a15c495c79c430d33acf2c95529589b7bdec4",
+      "bytes": 11968,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "Tanjiro_Walk_High_Detail.png",
+      "categorized_path": "01_Characters/Tanjiro/Prototype/Standalone_Walk/Tanjiro_Walk_High_Detail.png",
+      "stored_path": "01_Characters/Tanjiro/Prototype/Standalone_Walk/Tanjiro_Walk_High_Detail.png",
+      "sha256": "7576a89fbe8ea2e9b6b5e6e90840be69dea2dd633cead67eb76e4e6beceb6264",
+      "bytes": 3100030,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "asset_checklist.csv",
+      "categorized_path": "06_QA_Manifests/Tanjiro/Drive_Asset_Checklist.csv",
+      "stored_path": "06_QA_Manifests/Tanjiro/asset_checklist.csv",
+      "sha256": "4dab7b2f312f884823f975d283dcd1c5a0e92a6859625878b67d8ea77e2b1ad8",
+      "bytes": 53259,
+      "byte_duplicate": true
+    }
+  ]
+}

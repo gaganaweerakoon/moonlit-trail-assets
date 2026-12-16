@@ -1,0 +1,362 @@
+[
+  {
+    "name": "head",
+    "file": "rig_parts/head.png",
+    "source_bounds_xywh": [
+      69,
+      88,
+      205,
+      247
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_hair",
+    "file": "rig_parts/front_hair.png",
+    "source_bounds_xywh": [
+      365,
+      64,
+      295,
+      287
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_hair",
+    "file": "rig_parts/rear_hair.png",
+    "source_bounds_xywh": [
+      706,
+      62,
+      295,
+      292
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "neck",
+    "file": "rig_parts/neck.png",
+    "source_bounds_xywh": [
+      1123,
+      115,
+      139,
+      188
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "upper_torso",
+    "file": "rig_parts/upper_torso.png",
+    "source_bounds_xywh": [
+      1410,
+      51,
+      236,
+      313
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "lower_torso",
+    "file": "rig_parts/lower_torso.png",
+    "source_bounds_xywh": [
+      1771,
+      82,
+      207,
+      252
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "pelvis",
+    "file": "rig_parts/pelvis.png",
+    "source_bounds_xywh": [
+      46,
+      504,
+      249,
+      223
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_upper_arm",
+    "file": "rig_parts/front_upper_arm.png",
+    "source_bounds_xywh": [
+      435,
+      485,
+      154,
+      264
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_forearm",
+    "file": "rig_parts/front_forearm.png",
+    "source_bounds_xywh": [
+      758,
+      511,
+      190,
+      208
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_hand",
+    "file": "rig_parts/front_hand.png",
+    "source_bounds_xywh": [
+      1137,
+      534,
+      117,
+      164
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_upper_arm",
+    "file": "rig_parts/rear_upper_arm.png",
+    "source_bounds_xywh": [
+      1462,
+      492,
+      144,
+      247
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_forearm",
+    "file": "rig_parts/rear_forearm.png",
+    "source_bounds_xywh": [
+      1787,
+      519,
+      181,
+      195
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_hand",
+    "file": "rig_parts/rear_hand.png",
+    "source_bounds_xywh": [
+      101,
+      946,
+      140,
+      157
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_thigh",
+    "file": "rig_parts/front_thigh.png",
+    "source_bounds_xywh": [
+      395,
+      855,
+      233,
+      339
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_shin",
+    "file": "rig_parts/front_shin.png",
+    "source_bounds_xywh": [
+      792,
+      880,
+      136,
+      289
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_foot",
+    "file": "rig_parts/front_foot.png",
+    "source_bounds_xywh": [
+      1106,
+      953,
+      129,
+      170
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_thigh",
+    "file": "rig_parts/rear_thigh.png",
+    "source_bounds_xywh": [
+      1418,
+      857,
+      239,
+      334
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_shin",
+    "file": "rig_parts/rear_shin.png",
+    "source_bounds_xywh": [
+      1793,
+      882,
+      154,
+      285
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_foot",
+    "file": "rig_parts/rear_foot.png",
+    "source_bounds_xywh": [
+      77,
+      1356,
+      206,
+      157
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_haori",
+    "file": "rig_parts/front_haori.png",
+    "source_bounds_xywh": [
+      367,
+      1258,
+      289,
+      355
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_haori",
+    "file": "rig_parts/rear_haori.png",
+    "source_bounds_xywh": [
+      720,
+      1266,
+      266,
+      336
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "front_sleeve",
+    "file": "rig_parts/front_sleeve.png",
+    "source_bounds_xywh": [
+      1086,
+      1257,
+      199,
+      327
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "rear_sleeve",
+    "file": "rig_parts/rear_sleeve.png",
+    "source_bounds_xywh": [
+      1448,
+      1276,
+      181,
+      315
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "white_belt",
+    "file": "rig_parts/white_belt.png",
+    "source_bounds_xywh": [
+      1765,
+      1396,
+      221,
+      79
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "near_earring",
+    "file": "rig_parts/near_earring.png",
+    "source_bounds_xywh": [
+      132,
+      1711,
+      75,
+      265
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "far_earring",
+    "file": "rig_parts/far_earring.png",
+    "source_bounds_xywh": [
+      475,
+      1711,
+      75,
+      265
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "katana",
+    "file": "rig_parts/katana.png",
+    "source_bounds_xywh": [
+      715,
+      1669,
+      273,
+      352
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "scabbard",
+    "file": "rig_parts/scabbard.png",
+    "source_bounds_xywh": [
+      1065,
+      1691,
+      263,
+      307
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "haori_torso",
+    "file": "rig_parts/haori_torso.png",
+    "source_bounds_xywh": [
+      1402,
+      1678,
+      267,
+      338
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  },
+  {
+    "name": "spare_open_hand",
+    "file": "rig_parts/spare_open_hand.png",
+    "source_bounds_xywh": [
+      1794,
+      1761,
+      168,
+      182
+    ],
+    "outer_padding_px": 12,
+    "pivot": "set in your rig; not inferred from the generated joints"
+  }
+]

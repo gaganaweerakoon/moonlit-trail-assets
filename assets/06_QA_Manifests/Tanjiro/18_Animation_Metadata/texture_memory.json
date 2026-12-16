@@ -1,0 +1,578 @@
+{
+  "combat__light_1": {
+    "texture_px": [
+      932,
+      470
+    ],
+    "decoded_rgba_bytes": 1752160,
+    "file_bytes": 254354
+  },
+  "combat__light_2": {
+    "texture_px": [
+      872,
+      502
+    ],
+    "decoded_rgba_bytes": 1750976,
+    "file_bytes": 254172
+  },
+  "combat__combo_finisher": {
+    "texture_px": [
+      1060,
+      472
+    ],
+    "decoded_rgba_bytes": 2001280,
+    "file_bytes": 259858
+  },
+  "combat__heavy": {
+    "texture_px": [
+      880,
+      478
+    ],
+    "decoded_rgba_bytes": 1682560,
+    "file_bytes": 255716
+  },
+  "combat__low": {
+    "texture_px": [
+      996,
+      474
+    ],
+    "decoded_rgba_bytes": 1888416,
+    "file_bytes": 241266
+  },
+  "combat__rising": {
+    "texture_px": [
+      800,
+      508
+    ],
+    "decoded_rgba_bytes": 1625600,
+    "file_bytes": 245182
+  },
+  "combat__airborne": {
+    "texture_px": [
+      856,
+      480
+    ],
+    "decoded_rgba_bytes": 1643520,
+    "file_bytes": 251248
+  },
+  "combat__kick": {
+    "texture_px": [
+      844,
+      474
+    ],
+    "decoded_rgba_bytes": 1600224,
+    "file_bytes": 268394
+  },
+  "defense__standing_guard": {
+    "texture_px": [
+      712,
+      474
+    ],
+    "decoded_rgba_bytes": 1349952,
+    "file_bytes": 269574
+  },
+  "defense__crouching_guard": {
+    "texture_px": [
+      868,
+      474
+    ],
+    "decoded_rgba_bytes": 1645728,
+    "file_bytes": 252930
+  },
+  "defense__parry": {
+    "texture_px": [
+      840,
+      488
+    ],
+    "decoded_rgba_bytes": 1639680,
+    "file_bytes": 265570
+  },
+  "defense__back_dodge": {
+    "texture_px": [
+      728,
+      476
+    ],
+    "decoded_rgba_bytes": 1386112,
+    "file_bytes": 273298
+  },
+  "defense__forward_roll": {
+    "texture_px": [
+      832,
+      474
+    ],
+    "decoded_rgba_bytes": 1577472,
+    "file_bytes": 249626
+  },
+  "defense__guard_break": {
+    "texture_px": [
+      760,
+      508
+    ],
+    "decoded_rgba_bytes": 1544320,
+    "file_bytes": 296468
+  },
+  "defense__stagger_recovery": {
+    "texture_px": [
+      744,
+      476
+    ],
+    "decoded_rgba_bytes": 1416576,
+    "file_bytes": 273682
+  },
+  "defense__counterattack": {
+    "texture_px": [
+      1084,
+      476
+    ],
+    "decoded_rgba_bytes": 2063936,
+    "file_bytes": 275454
+  },
+  "extras__entrance": {
+    "texture_px": [
+      576,
+      472
+    ],
+    "decoded_rgba_bytes": 1087488,
+    "file_bytes": 240014
+  },
+  "extras__sword_draw": {
+    "texture_px": [
+      856,
+      484
+    ],
+    "decoded_rgba_bytes": 1657216,
+    "file_bytes": 249202
+  },
+  "extras__sword_sheathe": {
+    "texture_px": [
+      828,
+      474
+    ],
+    "decoded_rgba_bytes": 1569888,
+    "file_bytes": 265530
+  },
+  "extras__breathing_charge": {
+    "texture_px": [
+      600,
+      444
+    ],
+    "decoded_rgba_bytes": 1065600,
+    "file_bytes": 230664
+  },
+  "extras__charge_interrupted": {
+    "texture_px": [
+      688,
+      486
+    ],
+    "decoded_rgba_bytes": 1337472,
+    "file_bytes": 269722
+  },
+  "extras__sprint_stop": {
+    "texture_px": [
+      840,
+      478
+    ],
+    "decoded_rgba_bytes": 1606080,
+    "file_bytes": 277114
+  },
+  "extras__turn_prep": {
+    "texture_px": [
+      612,
+      514
+    ],
+    "decoded_rgba_bytes": 1258272,
+    "file_bytes": 274540
+  },
+  "extras__victory_bow": {
+    "texture_px": [
+      564,
+      486
+    ],
+    "decoded_rgba_bytes": 1096416,
+    "file_bytes": 239116
+  },
+  "movement__idle": {
+    "texture_px": [
+      572,
+      470
+    ],
+    "decoded_rgba_bytes": 1075360,
+    "file_bytes": 258162
+  },
+  "movement__walk_forward": {
+    "texture_px": [
+      692,
+      470
+    ],
+    "decoded_rgba_bytes": 1300960,
+    "file_bytes": 250594
+  },
+  "movement__walk_backward": {
+    "texture_px": [
+      644,
+      472
+    ],
+    "decoded_rgba_bytes": 1215872,
+    "file_bytes": 266814
+  },
+  "movement__run": {
+    "texture_px": [
+      748,
+      438
+    ],
+    "decoded_rgba_bytes": 1310496,
+    "file_bytes": 266200
+  },
+  "movement__jump": {
+    "texture_px": [
+      744,
+      474
+    ],
+    "decoded_rgba_bytes": 1410624,
+    "file_bytes": 267580
+  },
+  "movement__fall_and_land": {
+    "texture_px": [
+      712,
+      466
+    ],
+    "decoded_rgba_bytes": 1327168,
+    "file_bytes": 263146
+  },
+  "movement__crouch_and_rise": {
+    "texture_px": [
+      612,
+      470
+    ],
+    "decoded_rgba_bytes": 1150560,
+    "file_bytes": 252682
+  },
+  "movement__dash": {
+    "texture_px": [
+      808,
+      470
+    ],
+    "decoded_rgba_bytes": 1519040,
+    "file_bytes": 289304
+  },
+  "reactions__light_hit": {
+    "texture_px": [
+      756,
+      476
+    ],
+    "decoded_rgba_bytes": 1439424,
+    "file_bytes": 278484
+  },
+  "reactions__heavy_hit": {
+    "texture_px": [
+      848,
+      476
+    ],
+    "decoded_rgba_bytes": 1614592,
+    "file_bytes": 298968
+  },
+  "reactions__airborne_knockback": {
+    "texture_px": [
+      972,
+      454
+    ],
+    "decoded_rgba_bytes": 1765152,
+    "file_bytes": 282144
+  },
+  "reactions__knockdown": {
+    "texture_px": [
+      1016,
+      300
+    ],
+    "decoded_rgba_bytes": 1219200,
+    "file_bytes": 240382
+  },
+  "reactions__get_up": {
+    "texture_px": [
+      856,
+      498
+    ],
+    "decoded_rgba_bytes": 1705152,
+    "file_bytes": 245156
+  },
+  "reactions__exhausted_idle": {
+    "texture_px": [
+      736,
+      486
+    ],
+    "decoded_rgba_bytes": 1430784,
+    "file_bytes": 259918
+  },
+  "reactions__victory": {
+    "texture_px": [
+      860,
+      488
+    ],
+    "decoded_rgba_bytes": 1678720,
+    "file_bytes": 267294
+  },
+  "reactions__defeat": {
+    "texture_px": [
+      916,
+      374
+    ],
+    "decoded_rgba_bytes": 1370336,
+    "file_bytes": 201664
+  },
+  "shared_fx__neutral_arc": {
+    "texture_px": [
+      904,
+      416
+    ],
+    "decoded_rgba_bytes": 1504256,
+    "file_bytes": 73002
+  },
+  "shared_fx__light_hit": {
+    "texture_px": [
+      832,
+      394
+    ],
+    "decoded_rgba_bytes": 1311232,
+    "file_bytes": 108932
+  },
+  "shared_fx__heavy_hit": {
+    "texture_px": [
+      956,
+      464
+    ],
+    "decoded_rgba_bytes": 1774336,
+    "file_bytes": 199688
+  },
+  "shared_fx__block_spark": {
+    "texture_px": [
+      800,
+      450
+    ],
+    "decoded_rgba_bytes": 1440000,
+    "file_bytes": 100710
+  },
+  "shared_fx__parry_flash": {
+    "texture_px": [
+      976,
+      486
+    ],
+    "decoded_rgba_bytes": 1897344,
+    "file_bytes": 185564
+  },
+  "shared_fx__guard_break": {
+    "texture_px": [
+      848,
+      414
+    ],
+    "decoded_rgba_bytes": 1404288,
+    "file_bytes": 145304
+  },
+  "shared_fx__dash_dust": {
+    "texture_px": [
+      928,
+      256
+    ],
+    "decoded_rgba_bytes": 950272,
+    "file_bytes": 84010
+  },
+  "shared_fx__landing_dust": {
+    "texture_px": [
+      976,
+      278
+    ],
+    "decoded_rgba_bytes": 1085312,
+    "file_bytes": 86398
+  },
+  "special_hinokami_fx__gathering_sparks": {
+    "texture_px": [
+      828,
+      386
+    ],
+    "decoded_rgba_bytes": 1278432,
+    "file_bytes": 326898
+  },
+  "special_hinokami_fx__crescent_buildup": {
+    "texture_px": [
+      908,
+      436
+    ],
+    "decoded_rgba_bytes": 1583552,
+    "file_bytes": 264106
+  },
+  "special_hinokami_fx__ignition_arc": {
+    "texture_px": [
+      928,
+      394
+    ],
+    "decoded_rgba_bytes": 1462528,
+    "file_bytes": 230062
+  },
+  "special_hinokami_fx__follow_through": {
+    "texture_px": [
+      1000,
+      408
+    ],
+    "decoded_rgba_bytes": 1632000,
+    "file_bytes": 387164
+  },
+  "special_hinokami_fx__impact_bloom": {
+    "texture_px": [
+      976,
+      456
+    ],
+    "decoded_rgba_bytes": 1780224,
+    "file_bytes": 412428
+  },
+  "special_hinokami_fx__trail_dissipate": {
+    "texture_px": [
+      836,
+      402
+    ],
+    "decoded_rgba_bytes": 1344288,
+    "file_bytes": 324642
+  },
+  "special_hinokami_fx__fallout_sparks": {
+    "texture_px": [
+      912,
+      446
+    ],
+    "decoded_rgba_bytes": 1627008,
+    "file_bytes": 221938
+  },
+  "special_hinokami_fx__final_wisps": {
+    "texture_px": [
+      604,
+      370
+    ],
+    "decoded_rgba_bytes": 893920,
+    "file_bytes": 62798
+  },
+  "special_poses__water_ready": {
+    "texture_px": [
+      600,
+      480
+    ],
+    "decoded_rgba_bytes": 1152000,
+    "file_bytes": 255502
+  },
+  "special_poses__water_surface_slash": {
+    "texture_px": [
+      896,
+      498
+    ],
+    "decoded_rgba_bytes": 1784832,
+    "file_bytes": 257332
+  },
+  "special_poses__water_wheel": {
+    "texture_px": [
+      836,
+      476
+    ],
+    "decoded_rgba_bytes": 1591744,
+    "file_bytes": 255064
+  },
+  "special_poses__flowing_dance": {
+    "texture_px": [
+      880,
+      474
+    ],
+    "decoded_rgba_bytes": 1668480,
+    "file_bytes": 260618
+  },
+  "special_poses__constant_flux_charge": {
+    "texture_px": [
+      864,
+      492
+    ],
+    "decoded_rgba_bytes": 1700352,
+    "file_bytes": 276462
+  },
+  "special_poses__constant_flux_finish": {
+    "texture_px": [
+      912,
+      490
+    ],
+    "decoded_rgba_bytes": 1787520,
+    "file_bytes": 268066
+  },
+  "special_poses__hinokami_dance_windup": {
+    "texture_px": [
+      872,
+      496
+    ],
+    "decoded_rgba_bytes": 1730048,
+    "file_bytes": 267640
+  },
+  "special_poses__hinokami_dance_release": {
+    "texture_px": [
+      964,
+      478
+    ],
+    "decoded_rgba_bytes": 1843168,
+    "file_bytes": 269132
+  },
+  "special_water_fx__droplets_charge": {
+    "texture_px": [
+      748,
+      372
+    ],
+    "decoded_rgba_bytes": 1113024,
+    "file_bytes": 233942
+  },
+  "special_water_fx__water_surface_slash": {
+    "texture_px": [
+      788,
+      386
+    ],
+    "decoded_rgba_bytes": 1216672,
+    "file_bytes": 108872
+  },
+  "special_water_fx__water_wheel": {
+    "texture_px": [
+      792,
+      394
+    ],
+    "decoded_rgba_bytes": 1248192,
+    "file_bytes": 319518
+  },
+  "special_water_fx__flowing_dance": {
+    "texture_px": [
+      856,
+      352
+    ],
+    "decoded_rgba_bytes": 1205248,
+    "file_bytes": 186312
+  },
+  "special_water_fx__constant_flux_charge": {
+    "texture_px": [
+      884,
+      420
+    ],
+    "decoded_rgba_bytes": 1485120,
+    "file_bytes": 393308
+  },
+  "special_water_fx__constant_flux_rush": {
+    "texture_px": [
+      896,
+      414
+    ],
+    "decoded_rgba_bytes": 1483776,
+    "file_bytes": 325246
+  },
+  "special_water_fx__impact_splash": {
+    "texture_px": [
+      872,
+      346
+    ],
+    "decoded_rgba_bytes": 1206848,
+    "file_bytes": 159068
+  },
+  "special_water_fx__dissipate": {
+    "texture_px": [
+      596,
+      304
+    ],
+    "decoded_rgba_bytes": 724736,
+    "file_bytes": 40104
+  }
+}

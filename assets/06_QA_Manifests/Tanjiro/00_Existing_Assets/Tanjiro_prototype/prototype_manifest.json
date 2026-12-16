@@ -1,0 +1,745 @@
+{
+  "scope": "Tanjiro Kamado only; other characters intentionally not included yet",
+  "status": "prototype asset pack",
+  "resolution_note": "Gemini renders are 2048 native. Verified animation frames were repacked into a 4096 canvas with 512px cells using alpha padding and no upscaling.",
+  "import_note": "Rows top to bottom, frames left to right. Rates and anchors are starting values; gameplay collision and timing require engine testing. No hitboxes are implied.",
+  "characters": [
+    {
+      "id": "01_tanjiro",
+      "name": "Tanjiro Kamado",
+      "assets": [
+        {
+          "file": "characters/01_tanjiro/body_parts.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "columns": 6,
+          "rows": 5,
+          "variable_bounds": "rig_parts.json"
+        },
+        {
+          "file": "characters/01_tanjiro/character.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/combat.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": null,
+          "animations": [
+            {
+              "name": "light_1",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 16
+            },
+            {
+              "name": "light_2",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 16
+            },
+            {
+              "name": "combo_finisher",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "heavy",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "low",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "rising",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "airborne",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "kick",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 15
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/defense.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": null,
+          "animations": [
+            {
+              "name": "standing_guard",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 10
+            },
+            {
+              "name": "crouching_guard",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 10
+            },
+            {
+              "name": "parry",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 16
+            },
+            {
+              "name": "back_dodge",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "forward_roll",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "guard_break",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "stagger_recovery",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "counterattack",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 15
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/extras.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": null,
+          "animations": [
+            {
+              "name": "entrance",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "sword_draw",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "sword_sheathe",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "breathing_charge",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "charge_interrupted",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "sprint_stop",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "turn_prep",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "victory_bow",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 12
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/ko_fx.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "columns": 4,
+          "rows": 2,
+          "frame_width": 512,
+          "frame_height": 1024,
+          "frame_count": 8,
+          "sequence": "row-major",
+          "suggested_fps": 14,
+          "ground_anchor_xy": null
+        },
+        {
+          "file": "characters/01_tanjiro/movement.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": null,
+          "animations": [
+            {
+              "name": "idle",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 10
+            },
+            {
+              "name": "walk_forward",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "walk_backward",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "run",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "jump",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "fall_and_land",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "crouch_and_rise",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "dash",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 15
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/portrait.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/reactions.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": null,
+          "animations": [
+            {
+              "name": "light_hit",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "heavy_hit",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "airborne_knockback",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "knockdown",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "get_up",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 10
+            },
+            {
+              "name": "exhausted_idle",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 9
+            },
+            {
+              "name": "victory",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 10
+            },
+            {
+              "name": "defeat",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 10
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/shared_fx.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": [
+            256,
+            256
+          ],
+          "animations": [
+            {
+              "name": "neutral_arc",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "light_hit",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "heavy_hit",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "block_spark",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "parry_flash",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "guard_break",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "dash_dust",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "landing_dust",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 14
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/special_hinokami_fx.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": [
+            256,
+            256
+          ],
+          "animations": [
+            {
+              "name": "gathering_sparks",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "crescent_buildup",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "ignition_arc",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "follow_through",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "impact_bloom",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "trail_dissipate",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "fallout_sparks",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "final_wisps",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 14
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/special_poses.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": null,
+          "animations": [
+            {
+              "name": "water_ready",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 10
+            },
+            {
+              "name": "water_surface_slash",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 16
+            },
+            {
+              "name": "water_wheel",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "flowing_dance",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "constant_flux_charge",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "constant_flux_finish",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 15
+            },
+            {
+              "name": "hinokami_dance_windup",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 12
+            },
+            {
+              "name": "hinokami_dance_release",
+              "row": 7,
+              "frames": 8,
+              "suggested_fps": 15
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/special_water_fx.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "columns": 8,
+          "rows": 8,
+          "frame_width": 512,
+          "frame_height": 512,
+          "ground_anchor_xy": [
+            256,
+            430
+          ],
+          "vfx_anchor_xy": [
+            256,
+            256
+          ],
+          "animations": [
+            {
+              "name": "droplets_charge",
+              "row": 0,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "water_surface_slash",
+              "row": 1,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "water_wheel",
+              "row": 2,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "flowing_dance",
+              "row": 3,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "constant_flux_charge",
+              "row": 4,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "constant_flux_rush",
+              "row": 5,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "impact_splash",
+              "row": 6,
+              "frames": 8,
+              "suggested_fps": 14
+            },
+            {
+              "name": "dissipate",
+              "row": 7,
+              "frames": 7,
+              "suggested_fps": 14
+            }
+          ]
+        },
+        {
+          "file": "characters/01_tanjiro/walk_forward_detail.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "columns": 4,
+          "rows": 2,
+          "frame_width": 512,
+          "frame_height": 1024,
+          "frame_count": 8,
+          "sequence": "row-major",
+          "suggested_fps": 14,
+          "ground_anchor_xy": [
+            256,
+            974
+          ]
+        }
+      ]
+    }
+  ],
+  "missing": {},
+  "tanjiro_additions_pending": [],
+  "transition_atlas_pending": false,
+  "high_detail_optional_pending": [],
+  "auxiliary_files": [
+    "characters/01_tanjiro/audio/music/music.json",
+    "characters/01_tanjiro/audio/music/river_to_ember.ogg",
+    "characters/01_tanjiro/audio/music/river_to_ember_game_loop.ogg",
+    "characters/01_tanjiro/audio/sfx/block.wav",
+    "characters/01_tanjiro/audio/sfx/breath_exertion.wav",
+    "characters/01_tanjiro/audio/sfx/breathing_charge.wav",
+    "characters/01_tanjiro/audio/sfx/dash.wav",
+    "characters/01_tanjiro/audio/sfx/guard_break.wav",
+    "characters/01_tanjiro/audio/sfx/hinokami_ignite.wav",
+    "characters/01_tanjiro/audio/sfx/hinokami_impact.wav",
+    "characters/01_tanjiro/audio/sfx/hinokami_slash.wav",
+    "characters/01_tanjiro/audio/sfx/hit_heavy.wav",
+    "characters/01_tanjiro/audio/sfx/hit_light.wav",
+    "characters/01_tanjiro/audio/sfx/ko_accent.wav",
+    "characters/01_tanjiro/audio/sfx/land.wav",
+    "characters/01_tanjiro/audio/sfx/parry.wav",
+    "characters/01_tanjiro/audio/sfx/roll.wav",
+    "characters/01_tanjiro/audio/sfx/step.wav",
+    "characters/01_tanjiro/audio/sfx/sword_draw.wav",
+    "characters/01_tanjiro/audio/sfx/sword_heavy.wav",
+    "characters/01_tanjiro/audio/sfx/sword_light.wav",
+    "characters/01_tanjiro/audio/sfx/sword_sheathe.wav",
+    "characters/01_tanjiro/audio/sfx/water_charge.wav",
+    "characters/01_tanjiro/audio/sfx/water_impact.wav",
+    "characters/01_tanjiro/audio/sfx/water_wheel.wav",
+    "characters/01_tanjiro/ui/constant_flux.png",
+    "characters/01_tanjiro/ui/flowing_dance.png",
+    "characters/01_tanjiro/ui/hinokami_kagura_dance.png",
+    "characters/01_tanjiro/ui/hud_portrait.png",
+    "characters/01_tanjiro/ui/ultimate_emblem.png",
+    "characters/01_tanjiro/ui/water_surface_slash.png",
+    "characters/01_tanjiro/ui/water_wheel.png",
+    "characters/01_tanjiro/rig_parts/far_earring.png",
+    "characters/01_tanjiro/rig_parts/front_foot.png",
+    "characters/01_tanjiro/rig_parts/front_forearm.png",
+    "characters/01_tanjiro/rig_parts/front_hair.png",
+    "characters/01_tanjiro/rig_parts/front_hand.png",
+    "characters/01_tanjiro/rig_parts/front_haori.png",
+    "characters/01_tanjiro/rig_parts/front_shin.png",
+    "characters/01_tanjiro/rig_parts/front_sleeve.png",
+    "characters/01_tanjiro/rig_parts/front_thigh.png",
+    "characters/01_tanjiro/rig_parts/front_upper_arm.png",
+    "characters/01_tanjiro/rig_parts/haori_torso.png",
+    "characters/01_tanjiro/rig_parts/head.png",
+    "characters/01_tanjiro/rig_parts/katana.png",
+    "characters/01_tanjiro/rig_parts/lower_torso.png",
+    "characters/01_tanjiro/rig_parts/near_earring.png",
+    "characters/01_tanjiro/rig_parts/neck.png",
+    "characters/01_tanjiro/rig_parts/pelvis.png",
+    "characters/01_tanjiro/rig_parts/rear_foot.png",
+    "characters/01_tanjiro/rig_parts/rear_forearm.png",
+    "characters/01_tanjiro/rig_parts/rear_hair.png",
+    "characters/01_tanjiro/rig_parts/rear_hand.png",
+    "characters/01_tanjiro/rig_parts/rear_haori.png",
+    "characters/01_tanjiro/rig_parts/rear_shin.png",
+    "characters/01_tanjiro/rig_parts/rear_sleeve.png",
+    "characters/01_tanjiro/rig_parts/rear_thigh.png",
+    "characters/01_tanjiro/rig_parts/rear_upper_arm.png",
+    "characters/01_tanjiro/rig_parts/scabbard.png",
+    "characters/01_tanjiro/rig_parts/spare_open_hand.png",
+    "characters/01_tanjiro/rig_parts/upper_torso.png",
+    "characters/01_tanjiro/rig_parts/white_belt.png"
+  ],
+  "rig_manifest": "characters/01_tanjiro/rig_parts.json",
+  "fighter_config": "characters/01_tanjiro/fighter_config.prototype.json",
+  "audio_note": "River to Ember is a Gemini-generated 2:01 instrumental with a 26.79-second loop edit. Sound effects are original procedural 48 kHz mono WAVs; no cast dialogue."
+}

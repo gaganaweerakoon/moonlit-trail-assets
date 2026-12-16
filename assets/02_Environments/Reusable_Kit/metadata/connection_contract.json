@@ -1,0 +1,31 @@
+{
+  "origin": "top left image pixels; pivots are local pixel points",
+  "door_height": 374,
+  "tile_pitch": 256,
+  "ground_surface_y": 0,
+  "floor_pitch": 450,
+  "roof_attaches_to": "wall.roof_seat",
+  "ladder_attaches_to": "climb_top / climb_bottom",
+  "layering": [
+    "sky",
+    "moon/stars",
+    "far mountains",
+    "mid mountains",
+    "forest",
+    "facades",
+    "terrain",
+    "traversal",
+    "lighting",
+    "foreground"
+  ],
+  "world_sections": "unbounded sequence, no fixed map data shipped",
+  "transition_pairs": {
+    "village/forest": "ground join module, with matching end pixels",
+    "forest/mountain": "ground join module, with matching end pixels",
+    "mountain/cave": "ground join module, with matching end pixels",
+    "forest/bamboo": "ground join module, with matching end pixels",
+    "village/river": "ground join module, with matching end pixels",
+    "river/mountain": "ground join module, with matching end pixels",
+    "mountain/shrine": "ground join module, with matching end pixels"
+  }
+}

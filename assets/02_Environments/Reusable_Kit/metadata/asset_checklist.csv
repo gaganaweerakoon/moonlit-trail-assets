@@ -1,0 +1,58 @@
+asset,category,source,width,height,alpha,mirror_x,visual_status,engine_status
+wall_small,architecture,wall_source.webp,850,450,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+roof_small,architecture,roof_source.webp,964,215,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+wall_wide,architecture,wall_source.webp,1370,450,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+roof_wide,architecture,roof_source.webp,1484,215,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+door_closed,attachment,props_source.webp,221,374,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+window_shoji,attachment,props_source.webp,305,191,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+door_open,attachment,props_source.webp,221,374,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+balcony,attachment,props_source.webp,455,145,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+ladder,attachment,props_source.webp,106,448,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+lantern_unlit,attachment,props_source.webp,67,102,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+cedar_foreground,foreground,nature_source.webp,429,660,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+bamboo_cluster,foreground,nature_source.webp,455,575,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+maple_foreground,foreground,nature_source.webp,261,233,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+crate,prop,nature_source.webp,122,110,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+fence,prop,nature_source.webp,320,115,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+bridge,traversal,nature_source.webp,512,118,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+stone_road,terrain,terrain_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+forest_ground,terrain,terrain_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+cliff_rock,terrain,terrain_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+timber,terrain,terrain_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+transition_village_forest,transition,terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_forest_village,transition,terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+platform_short,traversal,terrain_source.webp,256,68,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+platform_medium,traversal,terrain_source.webp,512,68,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+platform_long,traversal,terrain_source.webp,768,68,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+cliff_section,terrain,terrain_source.webp,256,512,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+cave_floor,terrain,biome_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+river_bank,terrain,biome_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+bamboo_ground,terrain,biome_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+shrine_stone_floor,terrain,biome_source.webp,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+transition_forest_mountain,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_mountain_forest,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_mountain_cave,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_cave_mountain,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_forest_bamboo,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_bamboo_forest,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_village_river,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_river_village,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_river_mountain,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_mountain_river,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_mountain_shrine,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+transition_shrine_mountain,transition,biome_source.webp + terrain_source.webp,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+cave_entrance,traversal,landmarks_source.webp,706,520,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+shrine_torii,scenery,landmarks_source.webp,680,550,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+wooden_stairs,traversal,landmarks_source.webp,450,285,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+rock_ledge,traversal,landmarks_source.webp,480,137,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+village_silhouette_far,scenery,landmarks_source.webp,1030,235,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+river_surface,scenery,landmarks_source.webp,1024,180,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+mountains_far,parallax,parallax_source.webp,1920,480,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+mountains_mid,parallax,parallax_source.webp,1920,460,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+forest_far,parallax,parallax_source.webp,1920,370,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+sky_night_base,parallax,authored gradient,1920,1080,opaque,False,REVIEWED_PROTOTYPE,NOT TESTED
+moon_full,parallax,authored independent moon,256,256,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+stars_overlay,parallax,authored independent stars,1920,410,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED
+lantern_glow,lighting,authored light overlay,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+warm_window_glow,lighting,authored light overlay,256,256,translucent,True,REVIEWED_PROTOTYPE,NOT TESTED
+ground_mist,atmosphere,authored ground mist,1024,192,translucent,False,REVIEWED_PROTOTYPE,NOT TESTED

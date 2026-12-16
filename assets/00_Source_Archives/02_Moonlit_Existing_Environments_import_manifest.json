@@ -1,0 +1,970 @@
+{
+  "project": "Moonlit Trail",
+  "season": 1,
+  "mode": "Existing assets only. No generated assets. Originals preserved in Drive. Byte-identical copies are indexed as aliases.",
+  "archive_sources": [
+    {
+      "filename": "env_01_modular_construction_kit.zip",
+      "drive_url": "https://drive.google.com/file/d/16oDjU-Dz0q-y73nZuE1J-mU09u-rf3eW/view",
+      "sha256": "4f520b20465ce9657eabd4827f258cc539c8828afc5e4f01d8df515f07400395",
+      "bytes": 17217346,
+      "original_file_count": 90
+    },
+    {
+      "filename": "moonlit_mountain_village_phase_a.zip",
+      "drive_url": "https://drive.google.com/file/d/1SIphMsXN75xCVSYNXg382hdgPiO2jdea/view",
+      "sha256": "0aa3ed7a7e1a8035326b50bb11f7b1d7e9754bb7de10ac4c51ecd5438cad5834",
+      "bytes": 18347618,
+      "original_file_count": 8
+    }
+  ],
+  "source_members": 105,
+  "unique_imported_files": 98,
+  "entries": [
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/README.md",
+      "categorized_path": "02_Environments/Reusable_Kit/README.md",
+      "stored_path": "02_Environments/Reusable_Kit/README.md",
+      "sha256": "582ebf5aab20e104ed34de71591c872c4ceaf1a2d5943e0062fe43db9432b5b5",
+      "bytes": 2742,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/metadata/asset_checklist.csv",
+      "categorized_path": "02_Environments/Reusable_Kit/metadata/asset_checklist.csv",
+      "stored_path": "02_Environments/Reusable_Kit/metadata/asset_checklist.csv",
+      "sha256": "2025354e1f3e77b602926c4adac41349787ff07e8748f52692cb43e7f5d28d01",
+      "bytes": 6136,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/metadata/connection_contract.json",
+      "categorized_path": "02_Environments/Reusable_Kit/metadata/connection_contract.json",
+      "stored_path": "02_Environments/Reusable_Kit/metadata/connection_contract.json",
+      "sha256": "065f17bc671a91c0177db48e8e27790f2a8e15b202e6ea79453464b4b71a73e4",
+      "bytes": 1024,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/metadata/environment_manifest.json",
+      "categorized_path": "02_Environments/Reusable_Kit/metadata/environment_manifest.json",
+      "stored_path": "02_Environments/Reusable_Kit/metadata/environment_manifest.json",
+      "sha256": "12110bc73e1c7ddbcd02572980f2e406169b568eaaeff5e860f0f000b2316e78",
+      "bytes": 36064,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/metadata/qa_layouts.json",
+      "categorized_path": "02_Environments/Reusable_Kit/metadata/qa_layouts.json",
+      "stored_path": "02_Environments/Reusable_Kit/metadata/qa_layouts.json",
+      "sha256": "4cde4e9ccf352a8bbd83cdc6c205ea5e6ac17ee220015b4adef5010c3dad28dc",
+      "bytes": 3964,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/metadata/qa_summary.json",
+      "categorized_path": "02_Environments/Reusable_Kit/metadata/qa_summary.json",
+      "stored_path": "02_Environments/Reusable_Kit/metadata/qa_summary.json",
+      "sha256": "cc13902abef5279bf5380636d534c673ab4a01139629d8d6f74b6afb0fb714ad",
+      "bytes": 282,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/alpha_black.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/alpha_black.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/alpha_black.jpg",
+      "sha256": "d2d2beff165de8bdd5ecc31fd500f0929922187cfc34765f5d8543b5636cd28c",
+      "bytes": 117645,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/alpha_gameplay.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/alpha_gameplay.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/alpha_gameplay.jpg",
+      "sha256": "02d52847c6f49b494048930435af27517ad9f916172e812fe8a66a89e4f9244f",
+      "bytes": 112329,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/alpha_gray.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/alpha_gray.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/alpha_gray.jpg",
+      "sha256": "0810356748bd2d5d75991ad34ba97f4daefaf0eb99f68ae54b8acc10de815214",
+      "bytes": 107825,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/alpha_white.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/alpha_white.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/alpha_white.jpg",
+      "sha256": "ff86380a126a8d77901428ee98fcd0389b7ea24d1dba873731c30a097de0f760",
+      "bytes": 128208,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/bridge_edge.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/bridge_edge.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/bridge_edge.jpg",
+      "sha256": "2e4be273324597214d3adedd2b2935c452a0deb88ec6bcb81c0a49ff42836559",
+      "bytes": 502903,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/continuous_four_sections.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/continuous_four_sections.jpg",
+      "stored_path": "02_Environments/Previews/continuous_four_sections.jpg",
+      "sha256": "5f3868f65bb02f972d59bb0ec1e78d91170128750cfa7834e7b0ae760ebb06ef",
+      "bytes": 1311205,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/continuous_four_sections_collision_overlay.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/continuous_four_sections_collision_overlay.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/continuous_four_sections_collision_overlay.jpg",
+      "sha256": "119da58e4664138c3828e2c4705ec3ab9e6cbdfa99c00face4fae1212851c28e",
+      "bytes": 1350768,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/forest_far_three_repeats.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/forest_far_three_repeats.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/forest_far_three_repeats.jpg",
+      "sha256": "2daec5fdad7fff46342437854dac2ae4531078e2d007950fd5e1ddca9ec9446c",
+      "bytes": 40665,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/forest_ground_three_repeats.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/forest_ground_three_repeats.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/forest_ground_three_repeats.jpg",
+      "sha256": "cf1b8be983573f8946153bf4b9712776690f5237dd7021b05776a955916faa40",
+      "bytes": 53559,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/kit_overview.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/kit_overview.jpg",
+      "stored_path": "02_Environments/Previews/kit_overview.jpg",
+      "sha256": "a30098f9f7680eb8374b49e4d7363a3206fd2177ca3209eec93466099fa92340",
+      "bytes": 571563,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/lantern_market.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/lantern_market.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/lantern_market.jpg",
+      "sha256": "026998fda1962ec3712d8dcbd03b623c7a6bc8b45b2ef55dd4a95c1dd0de6a31",
+      "bytes": 484986,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/mountains_far_three_repeats.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/mountains_far_three_repeats.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/mountains_far_three_repeats.jpg",
+      "sha256": "ca4b47153dd572e5823077d7d29eabedfcb930bf2914a6d3abdfd8579cecdab0",
+      "bytes": 24121,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/mountains_mid_three_repeats.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/mountains_mid_three_repeats.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/mountains_mid_three_repeats.jpg",
+      "sha256": "5f04a1d0f4e25f75c3e11aa3eeb7beb6f00ae83818d6ee177a5f3b82e8b76784",
+      "bytes": 34983,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/seven_biome_joins.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/seven_biome_joins.jpg",
+      "stored_path": "02_Environments/Previews/seven_biome_joins.jpg",
+      "sha256": "0edb5a9d4071dc5ef2715ece1198830ca0ebb057d6b93acd50c7fef1da67e4a2",
+      "bytes": 165185,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/stacked_houses.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/stacked_houses.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/stacked_houses.jpg",
+      "sha256": "5489e4cfb20f75e45bd573d301c2ba6d98547e1cf2eb281cc77c2f54a0462de0",
+      "bytes": 539445,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/previews/stone_road_three_repeats.jpg",
+      "categorized_path": "02_Environments/Previews/Modular_Kit/stone_road_three_repeats.jpg",
+      "stored_path": "02_Environments/Previews/Modular_Kit/stone_road_three_repeats.jpg",
+      "sha256": "90160dc2b0729e00607562b6170bc5512fbf2857aef1deea3733d28a22ce4c6b",
+      "bytes": 50358,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/biome_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/biome_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/biome_source.webp",
+      "sha256": "8d3935cb3c09c5b145d27395114200b22a9b218b35e4178c3d59d40b8b06bbc4",
+      "bytes": 758554,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/landmarks_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/landmarks_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/landmarks_source.webp",
+      "sha256": "4a5efbb435b86fdd602b4b7847b89177818a3b049fbed02bb5d97e054fb2f0d8",
+      "bytes": 254066,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/nature_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/nature_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/nature_source.webp",
+      "sha256": "bf32e9c9c3d2395039bc431c9fa1f2db3a47c5960a2e7c79d7972703c11c0ee8",
+      "bytes": 279920,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/parallax_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/parallax_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/parallax_source.webp",
+      "sha256": "63d424e05ac62551a35f6e764e9581cb702f6f5a909d01d1a50840f914b3d073",
+      "bytes": 148888,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/props_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/props_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/props_source.webp",
+      "sha256": "d80d92a87d6c4bd89945f72318490d1962628c32707c7085d9fd59fc839ffebe",
+      "bytes": 186654,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/roof_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/roof_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/roof_source.webp",
+      "sha256": "d61113fea46324699359ac3fb2fb84a671dfda73e539c569e10a23f0e6d56c47",
+      "bytes": 268156,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/terrain_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/terrain_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/terrain_source.webp",
+      "sha256": "988cefb1d5e514f97d4a110c0787405bdf8857f1ceba754a9b55b076d3b13d68",
+      "bytes": 746414,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/sources/wall_source.webp",
+      "categorized_path": "02_Environments/Reusable_Kit/sources/wall_source.webp",
+      "stored_path": "02_Environments/Reusable_Kit/sources/wall_source.webp",
+      "sha256": "418c4f6fd175c9c0fd6af70687f99ae8c5b090020f32c83b447f6338ce53837d",
+      "bytes": 216964,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/balcony.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/balcony.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/balcony.png",
+      "sha256": "2adbe911252d07fa1c6c1b7bfcee9bdf7a69fb9865e132e95a73593c5648d9a0",
+      "bytes": 65877,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/bamboo_cluster.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/bamboo_cluster.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/bamboo_cluster.png",
+      "sha256": "d95a4b11d0665e9acbda7d2ae970505f17db89db392bc0a03d40ae616cdcae2d",
+      "bytes": 315459,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/bamboo_ground.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/bamboo_ground.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/bamboo_ground.png",
+      "sha256": "48a1a32719561bfd74ccd142a4108b0b2768e7749df79bbdf5bdb542fadee814",
+      "bytes": 130042,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/bridge.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/bridge.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/bridge.png",
+      "sha256": "b8ded361e9727c0ed206acae1d8da077e091ea6653d3500f8ace3044918d0394",
+      "bytes": 71770,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/cave_entrance.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/cave_entrance.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/cave_entrance.png",
+      "sha256": "20d0a16c317679a6149d9d367a9a20c6694730c57e5d8c590bf65da3d9dc46de",
+      "bytes": 482612,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/cave_floor.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/cave_floor.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/cave_floor.png",
+      "sha256": "67615e9dc98485d0141b6561760250dc7841073527d771d9c3a89eec7cb738f5",
+      "bytes": 116343,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/cedar_foreground.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/cedar_foreground.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/cedar_foreground.png",
+      "sha256": "bdc31e140f5bac9b28103d5e73a96d6f898fe77e8af0096bebb3acf9a1b596e1",
+      "bytes": 295027,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/cliff_rock.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/cliff_rock.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/cliff_rock.png",
+      "sha256": "dec4b1bfe8149095bc571b59bd924e7c0b180bb3497b196d2d46dbfa4c100025",
+      "bytes": 116101,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/cliff_section.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/cliff_section.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/cliff_section.png",
+      "sha256": "c6f76e5c11adb4a71059dc8f93696f609f3db373080fe7d1a4ce382a392f36f2",
+      "bytes": 203076,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/crate.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/crate.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/crate.png",
+      "sha256": "fd750f61270fb0988568b147542b88bf06de2eda5636e77f7388745f584ba5c7",
+      "bytes": 22317,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/door_closed.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/door_closed.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/door_closed.png",
+      "sha256": "f1fab5e611dc5c0e7204937d710093c72a6be23b7a77aae148008a243a24a472",
+      "bytes": 111148,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/door_open.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/door_open.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/door_open.png",
+      "sha256": "e65bb7c5ad166fee466fc71446ef1e6f391bec8a8f226683e813c442567a6acf",
+      "bytes": 45673,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/fence.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/fence.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/fence.png",
+      "sha256": "6b599ec55f3693c2ca7016e3e2f881ed494b0ab9abc52d4349a0ada0762e10dd",
+      "bytes": 39585,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/forest_far.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/forest_far.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/forest_far.png",
+      "sha256": "41e015577419e5c9279ade3d6511cd02dfbd417b078956f70cf937ead47a1b1e",
+      "bytes": 506301,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/forest_ground.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/forest_ground.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/forest_ground.png",
+      "sha256": "5379a5fb6bd8e8759f4d3051e268afdb79b71d7c14cadeb7ec3199cfa5556f62",
+      "bytes": 124016,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/ground_mist.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/ground_mist.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/ground_mist.png",
+      "sha256": "9a440878f4175add2bd8a0d034cf8e9d98e4cfebc9bb350176a0e475a8ddf8ea",
+      "bytes": 1277,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/ladder.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/ladder.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/ladder.png",
+      "sha256": "91fac54968a1e439de3b1350323d8e65819674de0970ada649b95d0135256ec2",
+      "bytes": 45120,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/lantern_glow.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/lantern_glow.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/lantern_glow.png",
+      "sha256": "cfa488e3c08b56fbaeed7d50e3577b784e49dc16f29e2b6e8978c9631a6194f7",
+      "bytes": 9056,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/lantern_unlit.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/lantern_unlit.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/lantern_unlit.png",
+      "sha256": "c316a2d65e3676c5cc82a98570a0262154351b37d8cf73f1bc00200664f81683",
+      "bytes": 10189,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/maple_foreground.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/maple_foreground.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/maple_foreground.png",
+      "sha256": "4a0c2444a45ce03fcd4431d1f0c33425664e1991779c5db665e3608510149b9d",
+      "bytes": 68668,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/moon_full.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/moon_full.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/moon_full.png",
+      "sha256": "d04c9fb5fbdd06b6b2033bc6b1e296232c0ab6dd8dd131651785998381e089d1",
+      "bytes": 26335,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/mountains_far.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/mountains_far.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/mountains_far.png",
+      "sha256": "93fa8ca378deb1211cdf7039e53ea9c41d8d4bcd92d12252e1c06c394eb8419d",
+      "bytes": 175419,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/mountains_mid.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/mountains_mid.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/mountains_mid.png",
+      "sha256": "cbd0421af4e6781daa656f7c85c2e1d07c029405978966b9b7a3c749e4241c5d",
+      "bytes": 350172,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/platform_long.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/platform_long.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/platform_long.png",
+      "sha256": "4348b174bf42e3a0db403cd1e3490f1434c1a8f36e807976a0384fe270f7b2e1",
+      "bytes": 22190,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/platform_medium.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/platform_medium.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/platform_medium.png",
+      "sha256": "d11c9f7d0f7922db3018763a29456d4e848989b93df97e33fe031ea6f1766462",
+      "bytes": 21329,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/platform_short.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/platform_short.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/platform_short.png",
+      "sha256": "93dffea516c73c694ef4627c41cbc51e55e4617c433002509ac560d0b6eb7061",
+      "bytes": 20115,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/river_bank.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/river_bank.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/river_bank.png",
+      "sha256": "113bc9066f046715a97d47934af491540ae4afa115837ffd1cc0cda2bb55cc76",
+      "bytes": 148186,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/river_surface.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/river_surface.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/river_surface.png",
+      "sha256": "0b1779d12132aeb1f78f9cda64f1f8ed9fd9b3f20dac9b795345a8a1304b30d2",
+      "bytes": 97271,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/rock_ledge.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/rock_ledge.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/rock_ledge.png",
+      "sha256": "826fcc1fed32c86353d6f82228bc9804229d258341438bf4d33a84862dbd602e",
+      "bytes": 97300,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/roof_small.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/roof_small.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/roof_small.png",
+      "sha256": "841e8a3632556018ea848439949577ea4b5649436e1ad2022db090acc5e1487d",
+      "bytes": 347764,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/roof_wide.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/roof_wide.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/roof_wide.png",
+      "sha256": "ebe13961dced14e8515b3f7d987e1768000f2a97569f232cbc32040a26dcc180",
+      "bytes": 497194,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/shrine_stone_floor.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/shrine_stone_floor.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/shrine_stone_floor.png",
+      "sha256": "a5a1582a8f39607229a6cc2c0836ec66ce3e51da2001e73b49ee4a72a9c26acc",
+      "bytes": 120156,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/shrine_torii.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/shrine_torii.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/shrine_torii.png",
+      "sha256": "2473384276e6fd53fff63862a667f02aa969eafcc23ea0d61dd8052d3be61bbc",
+      "bytes": 207164,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/sky_night_base.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/sky_night_base.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/sky_night_base.png",
+      "sha256": "09e823c36ab4892b1f7ffb53335aad4e22baa2cc774900aee52ccf3976a6dbdd",
+      "bytes": 10830,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/stars_overlay.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/stars_overlay.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/stars_overlay.png",
+      "sha256": "782c864b90cbb6e312d10f1db81eaa69301913d091b330a9f96b68eedbb334bd",
+      "bytes": 3764,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/stone_road.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/stone_road.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/stone_road.png",
+      "sha256": "7a2d06bfb4138adf631cb6c82998ecf6cc067b9f9490b3d5d55db9517bf9e3ff",
+      "bytes": 113689,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/timber.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/timber.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/timber.png",
+      "sha256": "26e243e342b3b228835ada2dfd51d6690e91174705c15adf1cf05d9a186057ac",
+      "bytes": 98614,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_bamboo_forest.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_bamboo_forest.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_bamboo_forest.png",
+      "sha256": "1f8d4b05a06e6a693dbc96db0685f89f302ecbae9854c77ead8480a39e3ff115",
+      "bytes": 127122,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_cave_mountain.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_cave_mountain.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_cave_mountain.png",
+      "sha256": "a1bd6816b927ee651e04f4eb493c2ac474b9c7782a8a2f00e6201ff60cdadcf3",
+      "bytes": 116155,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_forest_bamboo.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_forest_bamboo.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_forest_bamboo.png",
+      "sha256": "545aa9914f27ef41455ce847c77c69661a103a28ba9fc757dcdbc9ca29076695",
+      "bytes": 127461,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_forest_mountain.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_forest_mountain.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_forest_mountain.png",
+      "sha256": "6583c4792b209ace103ce83edf7cbe0656ae9fcf7063bebf835407d23528d1ed",
+      "bytes": 118636,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_forest_village.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_forest_village.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_forest_village.png",
+      "sha256": "c74dfd57e8154603d2ccefd078ce27906c35e2ec388c2aa64d9f7e7783d0c13e",
+      "bytes": 117978,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_mountain_cave.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_mountain_cave.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_mountain_cave.png",
+      "sha256": "f37c1e9457202b2424f684ca4ea2dbf921076e701ae39c6efa084d64300107f5",
+      "bytes": 114987,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_mountain_forest.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_mountain_forest.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_mountain_forest.png",
+      "sha256": "7768c3f880f761fc2334e0cb49b5eb45a145a930c5d1a6ebfd277ad9f6112cf8",
+      "bytes": 119670,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_mountain_river.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_mountain_river.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_mountain_river.png",
+      "sha256": "f858fb0a3f0d11abdc4d03d6f68523b2b534898b6962414688b762c0b102bc2a",
+      "bytes": 132314,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_mountain_shrine.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_mountain_shrine.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_mountain_shrine.png",
+      "sha256": "9d6cd0dae40e5cee8133d111cab37c2950072a6a1ca9833c9a11da9351fd59c9",
+      "bytes": 118164,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_river_mountain.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_river_mountain.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_river_mountain.png",
+      "sha256": "cabebd38ad1f2b7d323ca71d78f295e782d9968f214aecf834b3bc1d9c2f3c1f",
+      "bytes": 131782,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_river_village.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_river_village.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_river_village.png",
+      "sha256": "550b27b55202d6c61b2b826c1e537a4dd0311ea3de1358fa451439eaa64c1090",
+      "bytes": 131982,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_shrine_mountain.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_shrine_mountain.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_shrine_mountain.png",
+      "sha256": "401c644d8ca889e1083c4c129c7802bf36cbe070aad21782b5f53d55bbac611e",
+      "bytes": 118793,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_village_forest.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_village_forest.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_village_forest.png",
+      "sha256": "e717d780fcf837e74707796c73b5df55dd9ca6db64c3af32adca125b9841ad8f",
+      "bytes": 118114,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/transition_village_river.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/transition_village_river.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/transition_village_river.png",
+      "sha256": "759eb0d2ea2a38b569af333d3778b2eba9c906633e3060014366583d98e6d28c",
+      "bytes": 131422,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/village_silhouette_far.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/village_silhouette_far.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/village_silhouette_far.png",
+      "sha256": "f0662d8313296356a700ad180c3c8d5c3a48a8a07293168448342eefa8c502d2",
+      "bytes": 364103,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/wall_small.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/wall_small.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/wall_small.png",
+      "sha256": "2cc236d9a65654a848a9dd8da2e0ec64c0df44717fa6fdbbc16cadddb7f86587",
+      "bytes": 463556,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/wall_wide.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/wall_wide.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/wall_wide.png",
+      "sha256": "7f3582ae62ab930698e1fb423393587f0d1d742021bf5859aa065b98e1322102",
+      "bytes": 754137,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/warm_window_glow.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/warm_window_glow.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/warm_window_glow.png",
+      "sha256": "4e813cd477d759c4052d706dbf2cf000f6ae33f87f35dbfd78cbf1ee0af9ce54",
+      "bytes": 7868,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/window_shoji.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/window_shoji.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/window_shoji.png",
+      "sha256": "d1c1ba683b53b1185244a79d0628b4a39912c8bb296ba0ae00d4cfcd36a2b643",
+      "bytes": 78433,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/textures/wooden_stairs.png",
+      "categorized_path": "02_Environments/Reusable_Kit/textures/wooden_stairs.png",
+      "stored_path": "02_Environments/Reusable_Kit/textures/wooden_stairs.png",
+      "sha256": "e17dd1fbbde90291ca2947551b2ce02ab4535951fd1db112391394442d58b2e4",
+      "bytes": 141545,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/tools/build_kit.py",
+      "categorized_path": "02_Environments/Reusable_Kit/tools/build_kit.py",
+      "stored_path": "02_Environments/Reusable_Kit/tools/build_kit.py",
+      "sha256": "44cd3b58289749e3f1f8026d767e363eb2d24d1a5a7529423094bb63280ae42d",
+      "bytes": 13244,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/tools/compose_previews.py",
+      "categorized_path": "02_Environments/Reusable_Kit/tools/compose_previews.py",
+      "stored_path": "02_Environments/Reusable_Kit/tools/compose_previews.py",
+      "sha256": "74353693902c5427ca8ecac3144c603273bee374b1ba7714e4a18abfd48a2c87",
+      "bytes": 6421,
+      "byte_duplicate": false
+    },
+    {
+      "source": "env_01_modular_construction_kit.zip",
+      "original_path": "env_01_modular_construction_kit/tools/verify_kit.py",
+      "categorized_path": "02_Environments/Reusable_Kit/tools/verify_kit.py",
+      "stored_path": "02_Environments/Reusable_Kit/tools/verify_kit.py",
+      "sha256": "861ce9edc7f182c33910ef2266f80bb79d2d473ff621511713d5487ed709f117",
+      "bytes": 3062,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "00_DOCUMENTATION/phase_a_preview.jpg",
+      "categorized_path": "02_Environments/Legacy_References/Phase_A/00_DOCUMENTATION/phase_a_preview.jpg",
+      "stored_path": "02_Environments/Previews/phase_a_preview.jpg",
+      "sha256": "6191e7fddf8220bce657d1e591a347835a33ab79b3f4679fb3da6d106b89ae03",
+      "bytes": 705083,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "00_DOCUMENTATION/phase_a_readme.md",
+      "categorized_path": "02_Environments/Legacy_References/Phase_A/00_DOCUMENTATION/phase_a_readme.md",
+      "stored_path": "02_Environments/Legacy_References/Phase_A/00_DOCUMENTATION/phase_a_readme.md",
+      "sha256": "95970b1ac56608b9b124af04c3c78569e2177c76afe6a7a9390eb976823c17d5",
+      "bytes": 1305,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "01_ART_DIRECTION/01_moonlit_lantern_street.png",
+      "categorized_path": "02_Environments/Concept_Art/01_moonlit_lantern_street.png",
+      "stored_path": "02_Environments/Concept_Art/01_moonlit_lantern_street.png",
+      "sha256": "2b24ab16767a4df8f11da8c800858a7862bb469b98e1536cabc43fd3e2784b10",
+      "bytes": 5098439,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "01_ART_DIRECTION/02_bamboo_forest.png",
+      "categorized_path": "02_Environments/Concept_Art/02_bamboo_forest.png",
+      "stored_path": "02_Environments/Concept_Art/02_bamboo_forest.png",
+      "sha256": "245ec4d021182bfcd31185612688ea259b16a3d131d9f16cdc59af12aa58d43a",
+      "bytes": 5435309,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "01_ART_DIRECTION/03_mountain_shrine.png",
+      "categorized_path": "02_Environments/Concept_Art/03_mountain_shrine.png",
+      "stored_path": "02_Environments/Concept_Art/03_mountain_shrine.png",
+      "sha256": "b93df3e4e0a3f14a4f361eef6e64ea32724c9871706a6d923a992f65b229da41",
+      "bytes": 5206616,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "17_ORIGINAL_GENERATIONS/01_moonlit_lantern_street.webp",
+      "categorized_path": "02_Environments/Legacy_References/Phase_A/17_ORIGINAL_GENERATIONS/01_moonlit_lantern_street.webp",
+      "stored_path": "02_Environments/Legacy_References/Phase_A/17_ORIGINAL_GENERATIONS/01_moonlit_lantern_street.webp",
+      "sha256": "6915bcea25f0e1791229c67ec521f7f7793814d85191784cb500d2f0b1bf7d36",
+      "bytes": 602502,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "17_ORIGINAL_GENERATIONS/02_bamboo_forest.webp",
+      "categorized_path": "02_Environments/Legacy_References/Phase_A/17_ORIGINAL_GENERATIONS/02_bamboo_forest.webp",
+      "stored_path": "02_Environments/Legacy_References/Phase_A/17_ORIGINAL_GENERATIONS/02_bamboo_forest.webp",
+      "sha256": "d213e9dc3fe74b71ead376ad1c4ede46f2b801b6f1079533ed792587372820ce",
+      "bytes": 632400,
+      "byte_duplicate": false
+    },
+    {
+      "source": "moonlit_mountain_village_phase_a.zip",
+      "original_path": "17_ORIGINAL_GENERATIONS/03_mountain_shrine.webp",
+      "categorized_path": "02_Environments/Legacy_References/Phase_A/17_ORIGINAL_GENERATIONS/03_mountain_shrine.webp",
+      "stored_path": "02_Environments/Legacy_References/Phase_A/17_ORIGINAL_GENERATIONS/03_mountain_shrine.webp",
+      "sha256": "e3768aa8991b807e22684a10f5982ece10fe31220a07bb13a634e167fc425409",
+      "bytes": 664658,
+      "byte_duplicate": false
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "01_moonlit_lantern_street.png",
+      "categorized_path": "02_Environments/Concept_Art/01_moonlit_lantern_street.png",
+      "stored_path": "02_Environments/Concept_Art/01_moonlit_lantern_street.png",
+      "sha256": "2b24ab16767a4df8f11da8c800858a7862bb469b98e1536cabc43fd3e2784b10",
+      "bytes": 5098439,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "02_bamboo_forest.png",
+      "categorized_path": "02_Environments/Concept_Art/02_bamboo_forest.png",
+      "stored_path": "02_Environments/Concept_Art/02_bamboo_forest.png",
+      "sha256": "245ec4d021182bfcd31185612688ea259b16a3d131d9f16cdc59af12aa58d43a",
+      "bytes": 5435309,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "03_mountain_shrine.png",
+      "categorized_path": "02_Environments/Concept_Art/03_mountain_shrine.png",
+      "stored_path": "02_Environments/Concept_Art/03_mountain_shrine.png",
+      "sha256": "b93df3e4e0a3f14a4f361eef6e64ea32724c9871706a6d923a992f65b229da41",
+      "bytes": 5206616,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "kit_overview.jpg",
+      "categorized_path": "02_Environments/Previews/kit_overview.jpg",
+      "stored_path": "02_Environments/Previews/kit_overview.jpg",
+      "sha256": "a30098f9f7680eb8374b49e4d7363a3206fd2177ca3209eec93466099fa92340",
+      "bytes": 571563,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "continuous_four_sections.jpg",
+      "categorized_path": "02_Environments/Previews/continuous_four_sections.jpg",
+      "stored_path": "02_Environments/Previews/continuous_four_sections.jpg",
+      "sha256": "5f3868f65bb02f972d59bb0ec1e78d91170128750cfa7834e7b0ae760ebb06ef",
+      "bytes": 1311205,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "seven_biome_joins.jpg",
+      "categorized_path": "02_Environments/Previews/seven_biome_joins.jpg",
+      "stored_path": "02_Environments/Previews/seven_biome_joins.jpg",
+      "sha256": "0edb5a9d4071dc5ef2715ece1198830ca0ebb057d6b93acd50c7fef1da67e4a2",
+      "bytes": 165185,
+      "byte_duplicate": true
+    },
+    {
+      "source": "Drive standalone",
+      "original_path": "phase_a_preview.jpg",
+      "categorized_path": "02_Environments/Previews/phase_a_preview.jpg",
+      "stored_path": "02_Environments/Previews/phase_a_preview.jpg",
+      "sha256": "6191e7fddf8220bce657d1e591a347835a33ab79b3f4679fb3da6d106b89ae03",
+      "bytes": 705083,
+      "byte_duplicate": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "native_px": [
+    2880,
+    1440
+  ],
+  "grid": [
+    4,
+    2
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "opaque_bbox": [
+        199,
+        51,
+        512,
+        693
+      ]
+    },
+    {
+      "frame": 2,
+      "opaque_bbox": [
+        197,
+        51,
+        512,
+        686
+      ]
+    },
+    {
+      "frame": 3,
+      "opaque_bbox": [
+        198,
+        51,
+        513,
+        683
+      ]
+    },
+    {
+      "frame": 4,
+      "opaque_bbox": [
+        196,
+        51,
+        514,
+        660
+      ]
+    },
+    {
+      "frame": 5,
+      "opaque_bbox": [
+        195,
+        51,
+        512,
+        682
+      ]
+    },
+    {
+      "frame": 6,
+      "opaque_bbox": [
+        205,
+        51,
+        511,
+        697
+      ]
+    },
+    {
+      "frame": 7,
+      "opaque_bbox": [
+        185,
+        51,
+        513,
+        683
+      ]
+    },
+    {
+      "frame": 8,
+      "opaque_bbox": [
+        200,
+        51,
+        513,
+        696
+      ]
+    }
+  ],
+  "status": "alpha, containment and exact uniqueness passed; no measured hand attachment"
+}

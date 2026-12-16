@@ -1,0 +1,372 @@
+﻿asset_id,category,expected_filename,actual_filename,origin,generation_status,resolution,frame_count,transparency,animation_status,qa_status,file_size_bytes,remaining_issues
+TNJ-001,MASTER CHARACTER ART CHECKLIST,character_master.png,character.png,existing,EXISTING — APPROVED,2048×2048,1,RGBA with transparent pixels,,QA PASSED,1807967,Reused at native resolution.
+TNJ-002,MASTER CHARACTER ART CHECKLIST,character_front.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-003,MASTER CHARACTER ART CHECKLIST,character_back.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-004,MASTER CHARACTER ART CHECKLIST,character_side_right.png,character.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1807967,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-005,MASTER CHARACTER ART CHECKLIST,character_three_quarter.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-006,MASTER CHARACTER ART CHECKLIST,character_sword_sheathed.png,character.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1807967,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-007,MASTER CHARACTER ART CHECKLIST,character_sword_drawn.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-008,MASTER CHARACTER ART CHECKLIST,character_with_box.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-009,MASTER CHARACTER ART CHECKLIST,character_without_box.png,character.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1807967,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-010,MASTER CHARACTER ART CHECKLIST,character_battle_stance.png,character.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1807967,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-011,MASTER CHARACTER ART CHECKLIST,character_turnaround.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-012,MASTER CHARACTER ART CHECKLIST,character_colour_palette.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-013,MASTER CHARACTER ART CHECKLIST,character_proportion_reference.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-014,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_default.png,portrait.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2802053,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-015,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_happy.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-016,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_smiling.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-017,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_determined.png,portrait.png,existing,EXISTING — APPROVED,2048×2048,1,RGBA with transparent pixels,,QA PASSED,2802053,Reused at native resolution.
+TNJ-018,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_angry.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-019,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_sad.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-020,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_surprised.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-021,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_worried.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-022,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_shocked.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-023,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_injured.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-024,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_exhausted.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-025,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_serious.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-026,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_focused.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-027,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_victory.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-028,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_defeat.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-029,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_breathing.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-030,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_speaking.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-031,PORTRAITS AND DIALOGUE EXPRESSIONS,portrait_eyes_closed.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-032,PORTRAITS AND DIALOGUE EXPRESSIONS,dialogue_mouth_closed.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-033,PORTRAITS AND DIALOGUE EXPRESSIONS,dialogue_mouth_half.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-034,PORTRAITS AND DIALOGUE EXPRESSIONS,dialogue_mouth_open.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-035,PORTRAITS AND DIALOGUE EXPRESSIONS,dialogue_eyes_open.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-036,PORTRAITS AND DIALOGUE EXPRESSIONS,dialogue_eyes_half.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-037,PORTRAITS AND DIALOGUE EXPRESSIONS,dialogue_eyes_closed.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-038,BASIC MOVEMENT ANIMATIONS,idle_normal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-039,BASIC MOVEMENT ANIMATIONS,idle_breathing.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 1; standalone framing, native detail and playback not approved to new brief."
+TNJ-040,BASIC MOVEMENT ANIMATIONS,idle_combat.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-041,BASIC MOVEMENT ANIMATIONS,idle_injured.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-042,BASIC MOVEMENT ANIMATIONS,idle_looking_around.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-043,BASIC MOVEMENT ANIMATIONS,walk_forward.png,walk_forward_detail.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3100030,"Native clipped-cell check passed; only 8 poses, not the requested 16; 512×1024 cells."
+TNJ-044,BASIC MOVEMENT ANIMATIONS,walk_backward.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 3; standalone framing, native detail and playback not approved to new brief."
+TNJ-045,BASIC MOVEMENT ANIMATIONS,walk_slow.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-046,BASIC MOVEMENT ANIMATIONS,run_forward.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 4; standalone framing, native detail and playback not approved to new brief."
+TNJ-047,BASIC MOVEMENT ANIMATIONS,sprint.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-048,BASIC MOVEMENT ANIMATIONS,sprint_start.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-049,BASIC MOVEMENT ANIMATIONS,sprint_stop.png,extras.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2951760,"Existing prototype row(s) 6; standalone framing, native detail and playback not approved to new brief."
+TNJ-050,BASIC MOVEMENT ANIMATIONS,turn_around.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-051,BASIC MOVEMENT ANIMATIONS,crouch_down.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 7; standalone framing, native detail and playback not approved to new brief."
+TNJ-052,BASIC MOVEMENT ANIMATIONS,crouch_idle.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-053,BASIC MOVEMENT ANIMATIONS,crouch_walk.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-054,BASIC MOVEMENT ANIMATIONS,stand_up.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 7; standalone framing, native detail and playback not approved to new brief."
+TNJ-055,BASIC MOVEMENT ANIMATIONS,dash_forward.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 8; standalone framing, native detail and playback not approved to new brief."
+TNJ-056,BASIC MOVEMENT ANIMATIONS,dash_backward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-057,BASIC MOVEMENT ANIMATIONS,slide.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-058,BASIC MOVEMENT ANIMATIONS,roll_forward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-059,BASIC MOVEMENT ANIMATIONS,roll_backward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-060,PLATFORMING AND EXPLORATION ANIMATIONS,jump_anticipation.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-061,PLATFORMING AND EXPLORATION ANIMATIONS,jump_takeoff.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-062,PLATFORMING AND EXPLORATION ANIMATIONS,jump_rising.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 5; standalone framing, native detail and playback not approved to new brief."
+TNJ-063,PLATFORMING AND EXPLORATION ANIMATIONS,jump_apex.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-064,PLATFORMING AND EXPLORATION ANIMATIONS,jump_falling.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 6; standalone framing, native detail and playback not approved to new brief."
+TNJ-065,PLATFORMING AND EXPLORATION ANIMATIONS,jump_forward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-066,PLATFORMING AND EXPLORATION ANIMATIONS,jump_backward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-067,PLATFORMING AND EXPLORATION ANIMATIONS,double_jump.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-068,PLATFORMING AND EXPLORATION ANIMATIONS,fall_long.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-069,PLATFORMING AND EXPLORATION ANIMATIONS,landing_soft.png,movement.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3068460,"Existing prototype row(s) 6; standalone framing, native detail and playback not approved to new brief."
+TNJ-070,PLATFORMING AND EXPLORATION ANIMATIONS,landing_hard.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-071,PLATFORMING AND EXPLORATION ANIMATIONS,landing_roll.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-072,PLATFORMING AND EXPLORATION ANIMATIONS,ledge_grab.png,ledge_grab.png,GPT Image,GENERATED,2048×1024,8,RGBA with transparent pixels,8-frame sequence,QA PASSED — PROTOTYPE,823409,New standalone short prototype. Technical grid and alpha checks passed; not a 16-frame final and not engine-tested.
+TNJ-073,PLATFORMING AND EXPLORATION ANIMATIONS,ledge_hang.png,ledge_hang.png,Gemini,GENERATED,2880×1440,8,RGBA with transparent pixels,8-frame sequence,QA PASSED — PROTOTYPE,1911994,New standalone short prototype. Technical grid and alpha checks passed; not a 16-frame final and not engine-tested.
+TNJ-074,PLATFORMING AND EXPLORATION ANIMATIONS,ledge_pull_up.png,ledge_pull_up.png,Gemini,GENERATED,2880×1440,8,RGBA with transparent pixels,8-frame sequence,QA PASSED — PROTOTYPE,1812914,New standalone short prototype. Technical grid and alpha checks passed; not a 16-frame final and not engine-tested.
+TNJ-075,PLATFORMING AND EXPLORATION ANIMATIONS,ledge_drop.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-076,PLATFORMING AND EXPLORATION ANIMATIONS,ledge_traverse.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-077,PLATFORMING AND EXPLORATION ANIMATIONS,ladder_enter.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-078,PLATFORMING AND EXPLORATION ANIMATIONS,ladder_climb_up.png,ladder_climb_up.png,new draft,EXISTING — REQUIRES CORRECTION,2048×2048,16,RGBA with transparent pixels,,TECHNICAL PASS / MOTION NOT APPROVED,2201727,"Valid RGBA grid, distinct contained poses. Visual review found the same forward bent knee through the cycle; no convincing alternating rung contact. Keep as draft, no duplicate requests during this usage window."
+TNJ-079,PLATFORMING AND EXPLORATION ANIMATIONS,ladder_climb_down.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-080,PLATFORMING AND EXPLORATION ANIMATIONS,ladder_idle.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-081,PLATFORMING AND EXPLORATION ANIMATIONS,ladder_exit.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-082,PLATFORMING AND EXPLORATION ANIMATIONS,wall_grab.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-083,PLATFORMING AND EXPLORATION ANIMATIONS,wall_slide.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-084,PLATFORMING AND EXPLORATION ANIMATIONS,wall_jump.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-085,PLATFORMING AND EXPLORATION ANIMATIONS,wall_climb.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-086,PLATFORMING AND EXPLORATION ANIMATIONS,rooftop_vault.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-087,PLATFORMING AND EXPLORATION ANIMATIONS,obstacle_vault.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-088,PLATFORMING AND EXPLORATION ANIMATIONS,rope_hang.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-089,PLATFORMING AND EXPLORATION ANIMATIONS,rope_climb.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-090,PLATFORMING AND EXPLORATION ANIMATIONS,rope_swing.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-091,PLATFORMING AND EXPLORATION ANIMATIONS,balance_beam_walk.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-092,PLATFORMING AND EXPLORATION ANIMATIONS,crawl.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-093,PLATFORMING AND EXPLORATION ANIMATIONS,shallow_water_walk.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-094,PLATFORMING AND EXPLORATION ANIMATIONS,swimming_idle.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-095,PLATFORMING AND EXPLORATION ANIMATIONS,swimming_forward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-096,WORLD INTERACTION ANIMATIONS,interact.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-097,WORLD INTERACTION ANIMATIONS,talk.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-098,WORLD INTERACTION ANIMATIONS,listen.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-099,WORLD INTERACTION ANIMATIONS,nod.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-100,WORLD INTERACTION ANIMATIONS,bow.png,extras.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2951760,"Existing prototype row(s) 8; standalone framing, native detail and playback not approved to new brief."
+TNJ-101,WORLD INTERACTION ANIMATIONS,point_forward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-102,WORLD INTERACTION ANIMATIONS,wave.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-103,WORLD INTERACTION ANIMATIONS,inspect_object.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-104,WORLD INTERACTION ANIMATIONS,collect_item.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-105,WORLD INTERACTION ANIMATIONS,open_chest.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-106,WORLD INTERACTION ANIMATIONS,open_door.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-107,WORLD INTERACTION ANIMATIONS,push_object.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-108,WORLD INTERACTION ANIMATIONS,pull_lever.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-109,WORLD INTERACTION ANIMATIONS,carry_object.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-110,WORLD INTERACTION ANIMATIONS,sit_down.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-111,WORLD INTERACTION ANIMATIONS,sitting_idle.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-112,WORLD INTERACTION ANIMATIONS,stand_from_sitting.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-113,WORLD INTERACTION ANIMATIONS,kneel.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-114,WORLD INTERACTION ANIMATIONS,rest.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-115,WORLD INTERACTION ANIMATIONS,sleep.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-116,WORLD INTERACTION ANIMATIONS,wake_up.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-117,WORLD INTERACTION ANIMATIONS,eat.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-118,WORLD INTERACTION ANIMATIONS,drink.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-119,WORLD INTERACTION ANIMATIONS,meditate.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-120,WORLD INTERACTION ANIMATIONS,training_breathing.png,extras.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2951760,"Existing prototype row(s) 4; standalone framing, native detail and playback not approved to new brief."
+TNJ-121,WORLD INTERACTION ANIMATIONS,smell_detection.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-122,WORLD INTERACTION ANIMATIONS,track_scent.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-123,WORLD INTERACTION ANIMATIONS,celebrate.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-124,BASIC COMBAT ANIMATIONS,combat_enter.png,extras.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2951760,"Existing prototype row(s) 1; standalone framing, native detail and playback not approved to new brief."
+TNJ-125,BASIC COMBAT ANIMATIONS,combat_exit.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-126,BASIC COMBAT ANIMATIONS,draw_sword.png,extras.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2951760,"Existing prototype row(s) 2; standalone framing, native detail and playback not approved to new brief."
+TNJ-127,BASIC COMBAT ANIMATIONS,sheath_sword.png,extras.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2951760,"Existing prototype row(s) 3; standalone framing, native detail and playback not approved to new brief."
+TNJ-128,BASIC COMBAT ANIMATIONS,combat_idle.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-129,BASIC COMBAT ANIMATIONS,combat_walk_forward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-130,BASIC COMBAT ANIMATIONS,combat_walk_backward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-131,BASIC COMBAT ANIMATIONS,light_attack_01.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 1; standalone framing, native detail and playback not approved to new brief."
+TNJ-132,BASIC COMBAT ANIMATIONS,light_attack_02.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 2; standalone framing, native detail and playback not approved to new brief."
+TNJ-133,BASIC COMBAT ANIMATIONS,light_attack_03.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-134,BASIC COMBAT ANIMATIONS,light_attack_04.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-135,BASIC COMBAT ANIMATIONS,heavy_attack_01.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 4; standalone framing, native detail and playback not approved to new brief."
+TNJ-136,BASIC COMBAT ANIMATIONS,heavy_attack_02.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-137,BASIC COMBAT ANIMATIONS,charged_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-138,BASIC COMBAT ANIMATIONS,forward_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-139,BASIC COMBAT ANIMATIONS,rising_attack.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 6; standalone framing, native detail and playback not approved to new brief."
+TNJ-140,BASIC COMBAT ANIMATIONS,downward_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-141,BASIC COMBAT ANIMATIONS,low_attack.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 5; standalone framing, native detail and playback not approved to new brief."
+TNJ-142,BASIC COMBAT ANIMATIONS,spinning_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-143,BASIC COMBAT ANIMATIONS,running_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-144,BASIC COMBAT ANIMATIONS,dash_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-145,BASIC COMBAT ANIMATIONS,crouching_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-146,BASIC COMBAT ANIMATIONS,aerial_attack_01.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 7; standalone framing, native detail and playback not approved to new brief."
+TNJ-147,BASIC COMBAT ANIMATIONS,aerial_attack_02.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-148,BASIC COMBAT ANIMATIONS,aerial_finisher.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-149,BASIC COMBAT ANIMATIONS,ground_slam.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-150,BASIC COMBAT ANIMATIONS,kick_front.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 8; standalone framing, native detail and playback not approved to new brief."
+TNJ-151,BASIC COMBAT ANIMATIONS,kick_side.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-152,BASIC COMBAT ANIMATIONS,kick_low.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-153,BASIC COMBAT ANIMATIONS,kick_air.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-154,BASIC COMBAT ANIMATIONS,counterattack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-155,BASIC COMBAT ANIMATIONS,combo_finisher.png,combat.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2968343,"Existing prototype row(s) 3; standalone framing, native detail and playback not approved to new brief."
+TNJ-156,BASIC COMBAT ANIMATIONS,execution_finisher.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-157,DEFENSIVE ANIMATIONS,guard_start.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-158,DEFENSIVE ANIMATIONS,guard_standing.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 1; standalone framing, native detail and playback not approved to new brief."
+TNJ-159,DEFENSIVE ANIMATIONS,guard_crouching.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 2; standalone framing, native detail and playback not approved to new brief."
+TNJ-160,DEFENSIVE ANIMATIONS,guard_impact_light.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-161,DEFENSIVE ANIMATIONS,guard_impact_heavy.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-162,DEFENSIVE ANIMATIONS,guard_release.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-163,DEFENSIVE ANIMATIONS,perfect_parry.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 3; standalone framing, native detail and playback not approved to new brief."
+TNJ-164,DEFENSIVE ANIMATIONS,parry_counter.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 8; standalone framing, native detail and playback not approved to new brief."
+TNJ-165,DEFENSIVE ANIMATIONS,guard_break.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 6; standalone framing, native detail and playback not approved to new brief."
+TNJ-166,DEFENSIVE ANIMATIONS,dodge_forward.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-167,DEFENSIVE ANIMATIONS,dodge_backward.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 4; standalone framing, native detail and playback not approved to new brief."
+TNJ-168,DEFENSIVE ANIMATIONS,dodge_air.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-169,DEFENSIVE ANIMATIONS,evade_roll.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 5; standalone framing, native detail and playback not approved to new brief."
+TNJ-170,DEFENSIVE ANIMATIONS,emergency_escape.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-171,DEFENSIVE ANIMATIONS,defensive_recovery.png,defense.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3141891,"Existing prototype row(s) 7; standalone framing, native detail and playback not approved to new brief."
+TNJ-172,DAMAGE AND REACTION ANIMATIONS,hit_light_high.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-173,DAMAGE AND REACTION ANIMATIONS,hit_light_mid.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 1; standalone framing, native detail and playback not approved to new brief."
+TNJ-174,DAMAGE AND REACTION ANIMATIONS,hit_light_low.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-175,DAMAGE AND REACTION ANIMATIONS,hit_heavy_high.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-176,DAMAGE AND REACTION ANIMATIONS,hit_heavy_mid.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 2; standalone framing, native detail and playback not approved to new brief."
+TNJ-177,DAMAGE AND REACTION ANIMATIONS,hit_heavy_low.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-178,DAMAGE AND REACTION ANIMATIONS,knockback.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-179,DAMAGE AND REACTION ANIMATIONS,knockback_air.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 3; standalone framing, native detail and playback not approved to new brief."
+TNJ-180,DAMAGE AND REACTION ANIMATIONS,stagger.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-181,DAMAGE AND REACTION ANIMATIONS,stunned.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-182,DAMAGE AND REACTION ANIMATIONS,wall_impact.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-183,DAMAGE AND REACTION ANIMATIONS,ground_impact.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-184,DAMAGE AND REACTION ANIMATIONS,knockdown_front.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-185,DAMAGE AND REACTION ANIMATIONS,knockdown_back.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 4; standalone framing, native detail and playback not approved to new brief."
+TNJ-186,DAMAGE AND REACTION ANIMATIONS,lying_down.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-187,DAMAGE AND REACTION ANIMATIONS,get_up_front.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-188,DAMAGE AND REACTION ANIMATIONS,get_up_back.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 5; standalone framing, native detail and playback not approved to new brief."
+TNJ-189,DAMAGE AND REACTION ANIMATIONS,quick_recovery.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-190,DAMAGE AND REACTION ANIMATIONS,exhausted.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 6; standalone framing, native detail and playback not approved to new brief."
+TNJ-191,DAMAGE AND REACTION ANIMATIONS,low_health_idle.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-192,DAMAGE AND REACTION ANIMATIONS,injured_walk.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-193,DAMAGE AND REACTION ANIMATIONS,defeated.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 8; standalone framing, native detail and playback not approved to new brief."
+TNJ-194,DAMAGE AND REACTION ANIMATIONS,unconscious.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-195,DAMAGE AND REACTION ANIMATIONS,revival.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-196,DAMAGE AND REACTION ANIMATIONS,victory.png,reactions.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3017079,"Existing prototype row(s) 7; standalone framing, native detail and playback not approved to new brief."
+TNJ-197,WATER BREATHING TECHNIQUES,water_01_surface_slash.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 2; standalone framing, native detail and playback not approved to new brief."
+TNJ-198,WATER BREATHING TECHNIQUES,water_02_water_wheel.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 3; standalone framing, native detail and playback not approved to new brief."
+TNJ-199,WATER BREATHING TECHNIQUES,water_03_flowing_dance.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 4; standalone framing, native detail and playback not approved to new brief."
+TNJ-200,WATER BREATHING TECHNIQUES,water_04_striking_tide.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-201,WATER BREATHING TECHNIQUES,water_05_blessed_rain_after_drought.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-202,WATER BREATHING TECHNIQUES,water_06_whirlpool.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-203,WATER BREATHING TECHNIQUES,water_07_drop_ripple_thrust.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-204,WATER BREATHING TECHNIQUES,water_08_waterfall_basin.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-205,WATER BREATHING TECHNIQUES,water_09_splashing_water_flow.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-206,WATER BREATHING TECHNIQUES,water_10_constant_flux.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,16,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 5,6; standalone framing, native detail and playback not approved to new brief."
+TNJ-207,WATER BREATHING TECHNIQUES,water_breathing_activate.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 1; standalone framing, native detail and playback not approved to new brief."
+TNJ-208,WATER BREATHING TECHNIQUES,water_breathing_charge.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-209,WATER BREATHING TECHNIQUES,water_breathing_hold.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-210,WATER BREATHING TECHNIQUES,water_breathing_release.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-211,WATER BREATHING TECHNIQUES,water_breathing_exhaustion.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-212,HINOKAMI KAGURA,hinokami_activation.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-213,HINOKAMI KAGURA,hinokami_breathing.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-214,HINOKAMI KAGURA,hinokami_charge.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 7; standalone framing, native detail and playback not approved to new brief."
+TNJ-215,HINOKAMI KAGURA,hinokami_dance.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,16,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 7,8; standalone framing, native detail and playback not approved to new brief."
+TNJ-216,HINOKAMI KAGURA,hinokami_finisher.png,special_poses.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,3075524,"Existing prototype row(s) 8; standalone framing, native detail and playback not approved to new brief."
+TNJ-217,HINOKAMI KAGURA,hinokami_recovery.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-218,HINOKAMI KAGURA,hinokami_exhaustion.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-219,PARTY AND COMPANION INTERACTIONS,companion_call.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-220,PARTY AND COMPANION INTERACTIONS,companion_follow_signal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-221,PARTY AND COMPANION INTERACTIONS,companion_wait_signal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-222,PARTY AND COMPANION INTERACTIONS,companion_attack_signal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-223,PARTY AND COMPANION INTERACTIONS,companion_defend_signal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-224,PARTY AND COMPANION INTERACTIONS,companion_help_up.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-225,PARTY AND COMPANION INTERACTIONS,companion_revive.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-226,PARTY AND COMPANION INTERACTIONS,companion_assist_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-227,PARTY AND COMPANION INTERACTIONS,companion_combo_start.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-228,PARTY AND COMPANION INTERACTIONS,companion_combo_finish.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-229,PARTY AND COMPANION INTERACTIONS,companion_switch_out.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-230,PARTY AND COMPANION INTERACTIONS,companion_switch_in.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-231,PARTY AND COMPANION INTERACTIONS,protect_companion.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-232,PARTY AND COMPANION INTERACTIONS,carry_companion.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-233,PARTY AND COMPANION INTERACTIONS,party_victory.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-234,SEPARATE VISUAL EFFECTS,water_slash_horizontal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-235,SEPARATE VISUAL EFFECTS,water_slash_vertical.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-236,SEPARATE VISUAL EFFECTS,water_slash_diagonal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-237,SEPARATE VISUAL EFFECTS,water_crescent.png,special_water_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2601689,"Matching effect exists in combined atlas, row(s) 2; map/export this first rather than regenerate."
+TNJ-238,SEPARATE VISUAL EFFECTS,water_wheel.png,special_water_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2601689,"Matching effect exists in combined atlas, row(s) 3; map/export this first rather than regenerate."
+TNJ-239,SEPARATE VISUAL EFFECTS,water_flowing_ribbon.png,special_water_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2601689,"Matching effect exists in combined atlas, row(s) 4; map/export this first rather than regenerate."
+TNJ-240,SEPARATE VISUAL EFFECTS,water_spiral.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-241,SEPARATE VISUAL EFFECTS,water_whirlpool.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-242,SEPARATE VISUAL EFFECTS,water_dragon.png,special_water_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,16,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2601689,"Matching effect exists in combined atlas, row(s) 5,6; map/export this first rather than regenerate."
+TNJ-243,SEPARATE VISUAL EFFECTS,water_splash.png,special_water_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2601689,"Matching effect exists in combined atlas, row(s) 7; map/export this first rather than regenerate."
+TNJ-244,SEPARATE VISUAL EFFECTS,water_droplets.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-245,SEPARATE VISUAL EFFECTS,water_foam.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-246,SEPARATE VISUAL EFFECTS,water_impact.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-247,SEPARATE VISUAL EFFECTS,water_aura.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-248,SEPARATE VISUAL EFFECTS,water_dash_trail.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-249,SEPARATE VISUAL EFFECTS,water_dissipation.png,special_water_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,7,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2601689,"Matching effect exists in combined atlas, row(s) 8; map/export this first rather than regenerate."
+TNJ-250,SEPARATE VISUAL EFFECTS,flame_slash_horizontal.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-251,SEPARATE VISUAL EFFECTS,flame_slash_vertical.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-252,SEPARATE VISUAL EFFECTS,flame_crescent.png,special_hinokami_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2863236,"Matching effect exists in combined atlas, row(s) 2; map/export this first rather than regenerate."
+TNJ-253,SEPARATE VISUAL EFFECTS,flame_wheel.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-254,SEPARATE VISUAL EFFECTS,flame_trail.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-255,SEPARATE VISUAL EFFECTS,flame_aura.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-256,SEPARATE VISUAL EFFECTS,flame_impact.png,special_hinokami_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2863236,"Matching effect exists in combined atlas, row(s) 5; map/export this first rather than regenerate."
+TNJ-257,SEPARATE VISUAL EFFECTS,flame_burst.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-258,SEPARATE VISUAL EFFECTS,flame_spiral.png,special_hinokami_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2863236,"Matching effect exists in combined atlas, row(s) 1; map/export this first rather than regenerate."
+TNJ-259,SEPARATE VISUAL EFFECTS,ember_particles.png,special_hinokami_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2863236,"Matching effect exists in combined atlas, row(s) 7; map/export this first rather than regenerate."
+TNJ-260,SEPARATE VISUAL EFFECTS,flame_dissipation.png,special_hinokami_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2863236,"Matching effect exists in combined atlas, row(s) 8; map/export this first rather than regenerate."
+TNJ-261,SEPARATE VISUAL EFFECTS,sword_trail.png,shared_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1455514,"Matching effect exists in combined atlas, row(s) 1; map/export this first rather than regenerate."
+TNJ-262,SEPARATE VISUAL EFFECTS,impact_flash.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-263,SEPARATE VISUAL EFFECTS,impact_sparks.png,shared_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1455514,"Matching effect exists in combined atlas, row(s) 2; map/export this first rather than regenerate."
+TNJ-264,SEPARATE VISUAL EFFECTS,perfect_parry_flash.png,shared_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1455514,"Matching effect exists in combined atlas, row(s) 5; map/export this first rather than regenerate."
+TNJ-265,SEPARATE VISUAL EFFECTS,guard_break_effect.png,shared_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1455514,"Matching effect exists in combined atlas, row(s) 6; map/export this first rather than regenerate."
+TNJ-266,SEPARATE VISUAL EFFECTS,shockwave.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-267,SEPARATE VISUAL EFFECTS,dash_afterimage.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-268,SEPARATE VISUAL EFFECTS,movement_dust.png,shared_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1455514,"Matching effect exists in combined atlas, row(s) 7; map/export this first rather than regenerate."
+TNJ-269,SEPARATE VISUAL EFFECTS,landing_dust.png,shared_fx.png,existing,EXISTING — REQUIRES CORRECTION,4096×4096,8,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1455514,"Matching effect exists in combined atlas, row(s) 8; map/export this first rather than regenerate."
+TNJ-270,SEPARATE VISUAL EFFECTS,running_dust.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-271,SEPARATE VISUAL EFFECTS,jump_dust.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-272,SEPARATE VISUAL EFFECTS,healing_effect.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-273,SEPARATE VISUAL EFFECTS,stamina_restore.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-274,SEPARATE VISUAL EFFECTS,breathing_aura.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-275,SEPARATE VISUAL EFFECTS,scent_trail.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-276,SEPARATE VISUAL EFFECTS,scent_detection_ring.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-277,SEPARATE VISUAL EFFECTS,opening_thread.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-278,SEPARATE VISUAL EFFECTS,level_up.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-279,SEPARATE VISUAL EFFECTS,revival_effect.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-280,EQUIPMENT AND ACCESSORIES,nichirin_sword.png,katana.png,existing,EXISTING — APPROVED,297×376,1,RGBA with transparent pixels,,QA PASSED,35464,Reused drawing; joint pivots remain to be rigged.
+TNJ-281,EQUIPMENT AND ACCESSORIES,nichirin_sheath.png,scabbard.png,existing,EXISTING — APPROVED,287×331,1,RGBA with transparent pixels,,QA PASSED,34369,Reused drawing; joint pivots remain to be rigged.
+TNJ-282,EQUIPMENT AND ACCESSORIES,sword_inventory_icon.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-283,EQUIPMENT AND ACCESSORIES,sword_equipped_icon.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-284,EQUIPMENT AND ACCESSORIES,checkered_haori.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-285,EQUIPMENT AND ACCESSORIES,corps_uniform.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-286,EQUIPMENT AND ACCESSORIES,earrings.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-287,EQUIPMENT AND ACCESSORIES,belt.png,white_belt.png,existing,EXISTING — APPROVED,245×103,1,RGBA with transparent pixels,,QA PASSED,31966,Reused drawing; joint pivots remain to be rigged.
+TNJ-288,EQUIPMENT AND ACCESSORIES,leg_wraps.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-289,EQUIPMENT AND ACCESSORIES,sandals.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-290,EQUIPMENT AND ACCESSORIES,wooden_box_closed.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-291,EQUIPMENT AND ACCESSORIES,wooden_box_open.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-292,EQUIPMENT AND ACCESSORIES,wooden_box_side.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-293,EQUIPMENT AND ACCESSORIES,wooden_box_back.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-294,EQUIPMENT AND ACCESSORIES,fox_mask.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-295,SKELETAL ANIMATION COMPONENTS,head_base.png,head.png,existing,EXISTING — APPROVED,229×271,1,RGBA with transparent pixels,,QA PASSED,69925,Reused drawing; joint pivots remain to be rigged.
+TNJ-296,SKELETAL ANIMATION COMPONENTS,hair_front.png,front_hair.png,existing,EXISTING — APPROVED,319×311,1,RGBA with transparent pixels,,QA PASSED,77899,Reused drawing; joint pivots remain to be rigged.
+TNJ-297,SKELETAL ANIMATION COMPONENTS,hair_back.png,rear_hair.png,existing,EXISTING — APPROVED,319×316,1,RGBA with transparent pixels,,QA PASSED,86210,Reused drawing; joint pivots remain to be rigged.
+TNJ-298,SKELETAL ANIMATION COMPONENTS,hair_side.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-299,SKELETAL ANIMATION COMPONENTS,eyes_open.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-300,SKELETAL ANIMATION COMPONENTS,eyes_closed.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-301,SKELETAL ANIMATION COMPONENTS,eyebrows.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-302,SKELETAL ANIMATION COMPONENTS,mouth.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-303,SKELETAL ANIMATION COMPONENTS,earrings_front.png,near_earring.png,existing,EXISTING — APPROVED,99×289,1,RGBA with transparent pixels,,QA PASSED,30150,Reused drawing; joint pivots remain to be rigged.
+TNJ-304,SKELETAL ANIMATION COMPONENTS,earrings_back.png,far_earring.png,existing,EXISTING — APPROVED,99×289,1,RGBA with transparent pixels,,QA PASSED,30237,Reused drawing; joint pivots remain to be rigged.
+TNJ-305,SKELETAL ANIMATION COMPONENTS,neck.png,neck.png,existing,EXISTING — APPROVED,163×212,1,RGBA with transparent pixels,,QA PASSED,35644,Reused drawing; joint pivots remain to be rigged.
+TNJ-306,SKELETAL ANIMATION COMPONENTS,upper_torso.png,upper_torso.png,existing,EXISTING — APPROVED,260×337,1,RGBA with transparent pixels,,QA PASSED,93456,Reused drawing; joint pivots remain to be rigged.
+TNJ-307,SKELETAL ANIMATION COMPONENTS,lower_torso.png,lower_torso.png,existing,EXISTING — APPROVED,231×276,1,RGBA with transparent pixels,,QA PASSED,68377,Reused drawing; joint pivots remain to be rigged.
+TNJ-308,SKELETAL ANIMATION COMPONENTS,pelvis.png,pelvis.png,existing,EXISTING — APPROVED,273×247,1,RGBA with transparent pixels,,QA PASSED,68942,Reused drawing; joint pivots remain to be rigged.
+TNJ-309,SKELETAL ANIMATION COMPONENTS,waist_belt.png,white_belt.png,existing,EXISTING — APPROVED,245×103,1,RGBA with transparent pixels,,QA PASSED,31966,Reused drawing; joint pivots remain to be rigged.
+TNJ-310,SKELETAL ANIMATION COMPONENTS,upper_arm_front.png,front_upper_arm.png,existing,EXISTING — APPROVED,178×288,1,RGBA with transparent pixels,,QA PASSED,42974,Reused drawing; joint pivots remain to be rigged.
+TNJ-311,SKELETAL ANIMATION COMPONENTS,forearm_front.png,front_forearm.png,existing,EXISTING — APPROVED,214×232,1,RGBA with transparent pixels,,QA PASSED,40069,Reused drawing; joint pivots remain to be rigged.
+TNJ-312,SKELETAL ANIMATION COMPONENTS,upper_arm_back.png,rear_upper_arm.png,existing,EXISTING — APPROVED,168×271,1,RGBA with transparent pixels,,QA PASSED,38937,Reused drawing; joint pivots remain to be rigged.
+TNJ-313,SKELETAL ANIMATION COMPONENTS,forearm_back.png,rear_forearm.png,existing,EXISTING — APPROVED,205×219,1,RGBA with transparent pixels,,QA PASSED,36038,Reused drawing; joint pivots remain to be rigged.
+TNJ-314,SKELETAL ANIMATION COMPONENTS,hand_front_open.png,spare_open_hand.png,existing,EXISTING — APPROVED,192×206,1,RGBA with transparent pixels,,QA PASSED,38182,Reused drawing; joint pivots remain to be rigged.
+TNJ-315,SKELETAL ANIMATION COMPONENTS,hand_front_fist.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-316,SKELETAL ANIMATION COMPONENTS,hand_front_grip.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-317,SKELETAL ANIMATION COMPONENTS,hand_back_open.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-318,SKELETAL ANIMATION COMPONENTS,hand_back_fist.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-319,SKELETAL ANIMATION COMPONENTS,hand_back_grip.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-320,SKELETAL ANIMATION COMPONENTS,thigh_front.png,front_thigh.png,existing,EXISTING — APPROVED,257×363,1,RGBA with transparent pixels,,QA PASSED,83100,Reused drawing; joint pivots remain to be rigged.
+TNJ-321,SKELETAL ANIMATION COMPONENTS,thigh_back.png,rear_thigh.png,existing,EXISTING — APPROVED,263×358,1,RGBA with transparent pixels,,QA PASSED,84745,Reused drawing; joint pivots remain to be rigged.
+TNJ-322,SKELETAL ANIMATION COMPONENTS,shin_front.png,front_shin.png,existing,EXISTING — APPROVED,160×313,1,RGBA with transparent pixels,,QA PASSED,56153,Reused drawing; joint pivots remain to be rigged.
+TNJ-323,SKELETAL ANIMATION COMPONENTS,shin_back.png,rear_shin.png,existing,EXISTING — APPROVED,178×309,1,RGBA with transparent pixels,,QA PASSED,61460,Reused drawing; joint pivots remain to be rigged.
+TNJ-324,SKELETAL ANIMATION COMPONENTS,foot_front.png,front_foot.png,existing,EXISTING — APPROVED,153×194,1,RGBA with transparent pixels,,QA PASSED,31831,Reused drawing; joint pivots remain to be rigged.
+TNJ-325,SKELETAL ANIMATION COMPONENTS,foot_back.png,rear_foot.png,existing,EXISTING — APPROVED,230×181,1,RGBA with transparent pixels,,QA PASSED,39236,Reused drawing; joint pivots remain to be rigged.
+TNJ-326,SKELETAL ANIMATION COMPONENTS,haori_front_panel.png,front_haori.png,existing,EXISTING — APPROVED,313×379,1,RGBA with transparent pixels,,QA PASSED,105131,Reused drawing; joint pivots remain to be rigged.
+TNJ-327,SKELETAL ANIMATION COMPONENTS,haori_back_panel.png,rear_haori.png,existing,EXISTING — APPROVED,290×360,1,RGBA with transparent pixels,,QA PASSED,104753,Reused drawing; joint pivots remain to be rigged.
+TNJ-328,SKELETAL ANIMATION COMPONENTS,haori_tail_front.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-329,SKELETAL ANIMATION COMPONENTS,haori_tail_back.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-330,SKELETAL ANIMATION COMPONENTS,sleeve_front.png,front_sleeve.png,existing,EXISTING — APPROVED,223×351,1,RGBA with transparent pixels,,QA PASSED,67056,Reused drawing; joint pivots remain to be rigged.
+TNJ-331,SKELETAL ANIMATION COMPONENTS,sleeve_back.png,rear_sleeve.png,existing,EXISTING — APPROVED,205×339,1,RGBA with transparent pixels,,QA PASSED,61321,Reused drawing; joint pivots remain to be rigged.
+TNJ-332,SKELETAL ANIMATION COMPONENTS,collar.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-333,SKELETAL ANIMATION COMPONENTS,trouser_front.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-334,SKELETAL ANIMATION COMPONENTS,trouser_back.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-335,USER INTERFACE ASSETS,hud_portrait.png,hud_portrait.png,existing,EXISTING — APPROVED,256×256,1,RGBA with transparent pixels,,QA PASSED,48944,Reused at native resolution.
+TNJ-336,USER INTERFACE ASSETS,hud_portrait_injured.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-337,USER INTERFACE ASSETS,hud_portrait_breathing.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-338,USER INTERFACE ASSETS,character_selection_card.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-339,USER INTERFACE ASSETS,character_unlock_art.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-340,USER INTERFACE ASSETS,character_profile_art.png,character.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,1807967,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-341,USER INTERFACE ASSETS,character_map_marker.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-342,USER INTERFACE ASSETS,party_member_icon.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-343,USER INTERFACE ASSETS,dialogue_portrait.png,portrait.png,existing,EXISTING — REQUIRES CORRECTION,2048×2048,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,2802053,"Candidate from existing artwork, not a separately approved angle, expression, or layout."
+TNJ-344,USER INTERFACE ASSETS,victory_art.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-345,USER INTERFACE ASSETS,defeat_art.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-346,USER INTERFACE ASSETS,loading_screen_art.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-347,ABILITY ICONS,icon_basic_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-348,ABILITY ICONS,icon_heavy_attack.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-349,ABILITY ICONS,icon_jump.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-350,ABILITY ICONS,icon_dash.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-351,ABILITY ICONS,icon_dodge.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-352,ABILITY ICONS,icon_guard.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-353,ABILITY ICONS,icon_parry.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-354,ABILITY ICONS,icon_climb.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-355,ABILITY ICONS,icon_interact.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-356,ABILITY ICONS,icon_scent_detection.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-357,ABILITY ICONS,icon_total_concentration_breathing.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-358,ABILITY ICONS,icon_water_01.png,water_surface_slash.png,existing,EXISTING — REQUIRES CORRECTION,192×192,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,17062,Existing 192px icon; below the requested 512px source.
+TNJ-359,ABILITY ICONS,icon_water_02.png,water_wheel.png,existing,EXISTING — REQUIRES CORRECTION,192×192,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,21249,Existing 192px icon; below the requested 512px source.
+TNJ-360,ABILITY ICONS,icon_water_03.png,flowing_dance.png,existing,EXISTING — REQUIRES CORRECTION,192×192,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,14037,Existing 192px icon; below the requested 512px source.
+TNJ-361,ABILITY ICONS,icon_water_04.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-362,ABILITY ICONS,icon_water_05.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-363,ABILITY ICONS,icon_water_06.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-364,ABILITY ICONS,icon_water_07.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-365,ABILITY ICONS,icon_water_08.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-366,ABILITY ICONS,icon_water_09.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-367,ABILITY ICONS,icon_water_10.png,constant_flux.png,existing,EXISTING — REQUIRES CORRECTION,192×192,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,18222,Existing 192px icon; below the requested 512px source.
+TNJ-368,ABILITY ICONS,icon_hinokami_kagura.png,hinokami_kagura_dance.png,existing,EXISTING — REQUIRES CORRECTION,192×192,1,RGBA with transparent pixels,prototype or candidate,PARTIAL / PROTOTYPE,17140,Existing 192px icon; below the requested 512px source.
+TNJ-369,ABILITY ICONS,icon_healing.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-370,ABILITY ICONS,icon_companion_assist.png,,,MISSING,,,,,NOT REVIEWED,,
+TNJ-371,ABILITY ICONS,icon_companion_revival.png,,,MISSING,,,,,NOT REVIEWED,,

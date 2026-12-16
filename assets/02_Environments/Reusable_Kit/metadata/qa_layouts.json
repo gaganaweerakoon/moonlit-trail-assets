@@ -1,0 +1,287 @@
+{
+  "note": "Offline scene samples only, not fixed-level or engine data. Collision and join positions are suggestions.",
+  "widths": [
+    2048,
+    2048,
+    2048,
+    2048
+  ],
+  "section_count": 4,
+  "layouts": [
+    {
+      "name": "lantern_market",
+      "blocks": [
+        [
+          70,
+          "wide",
+          1
+        ],
+        [
+          1230,
+          "small",
+          1
+        ]
+      ],
+      "route": "market lane"
+    },
+    {
+      "name": "stacked_houses",
+      "blocks": [
+        [
+          120,
+          "small",
+          2
+        ],
+        [
+          1260,
+          "small",
+          1
+        ]
+      ],
+      "route": "two-floor exterior"
+    },
+    {
+      "name": "bridge_edge",
+      "blocks": [
+        [
+          60,
+          "small",
+          1
+        ],
+        [
+          850,
+          "wide",
+          1
+        ]
+      ],
+      "route": "village to forest"
+    }
+  ],
+  "annotations": [
+    {
+      "kind": "door interaction",
+      "p": [
+        589,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          265,
+          476
+        ],
+        [
+          1079,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        1596,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          1339,
+          476
+        ],
+        [
+          1868,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "ground",
+      "segment": [
+        [
+          0,
+          1040
+        ],
+        [
+          2048,
+          1040
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        2534,
+        1040
+      ]
+    },
+    {
+      "kind": "ladder",
+      "segment": [
+        [
+          2901,
+          632
+        ],
+        [
+          2901,
+          1040
+        ]
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          2277,
+          80
+        ],
+        [
+          2806,
+          80
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        3674,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          3417,
+          476
+        ],
+        [
+          3946,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "ground",
+      "segment": [
+        [
+          2048,
+          1040
+        ],
+        [
+          4096,
+          1040
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        4685,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          4361,
+          476
+        ],
+        [
+          5175,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        5692,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          5435,
+          476
+        ],
+        [
+          5964,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "ground",
+      "segment": [
+        [
+          4096,
+          1040
+        ],
+        [
+          6144,
+          1040
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        6570,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          6313,
+          476
+        ],
+        [
+          6842,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "door interaction",
+      "p": [
+        7513,
+        1040
+      ]
+    },
+    {
+      "kind": "roof ridge / ledges",
+      "segment": [
+        [
+          7189,
+          476
+        ],
+        [
+          8003,
+          476
+        ]
+      ]
+    },
+    {
+      "kind": "ground",
+      "segment": [
+        [
+          6144,
+          1040
+        ],
+        [
+          8192,
+          1040
+        ]
+      ]
+    }
+  ]
+}

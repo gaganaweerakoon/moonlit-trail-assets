@@ -1,0 +1,85 @@
+{
+  "native_atlas_px": [
+    2880,
+    1440
+  ],
+  "grid": [
+    4,
+    2
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "opaque_bbox": [
+        183,
+        59,
+        501,
+        694
+      ]
+    },
+    {
+      "frame": 2,
+      "opaque_bbox": [
+        186,
+        74,
+        500,
+        667
+      ]
+    },
+    {
+      "frame": 3,
+      "opaque_bbox": [
+        178,
+        59,
+        502,
+        649
+      ]
+    },
+    {
+      "frame": 4,
+      "opaque_bbox": [
+        121,
+        56,
+        516,
+        617
+      ]
+    },
+    {
+      "frame": 5,
+      "opaque_bbox": [
+        114,
+        65,
+        543,
+        664
+      ]
+    },
+    {
+      "frame": 6,
+      "opaque_bbox": [
+        97,
+        82,
+        551,
+        681
+      ]
+    },
+    {
+      "frame": 7,
+      "opaque_bbox": [
+        116,
+        163,
+        536,
+        695
+      ]
+    },
+    {
+      "frame": 8,
+      "opaque_bbox": [
+        166,
+        48,
+        532,
+        695
+      ]
+    }
+  ],
+  "qa": "Alpha and containment passed. Pose order visually reads as pull-up; actual hand contacts and root motion remain proposed."
+}

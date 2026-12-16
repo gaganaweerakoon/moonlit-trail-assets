@@ -1,0 +1,107 @@
+{
+  "source_native_px": [
+    1774,
+    887
+  ],
+  "export_px": [
+    2048,
+    1024
+  ],
+  "frame_count": 8,
+  "cell_px": [
+    512,
+    512
+  ],
+  "upscaled": false,
+  "frames": [
+    {
+      "frame": 1,
+      "opaque_box_in_cell": [
+        113,
+        67,
+        404,
+        454
+      ],
+      "alpha_pixels": 43584,
+      "height": 387
+    },
+    {
+      "frame": 2,
+      "opaque_box_in_cell": [
+        107,
+        53,
+        376,
+        456
+      ],
+      "alpha_pixels": 45582,
+      "height": 403
+    },
+    {
+      "frame": 3,
+      "opaque_box_in_cell": [
+        117,
+        48,
+        376,
+        459
+      ],
+      "alpha_pixels": 45316,
+      "height": 411
+    },
+    {
+      "frame": 4,
+      "opaque_box_in_cell": [
+        121,
+        48,
+        377,
+        452
+      ],
+      "alpha_pixels": 41842,
+      "height": 404
+    },
+    {
+      "frame": 5,
+      "opaque_box_in_cell": [
+        169,
+        44,
+        376,
+        381
+      ],
+      "alpha_pixels": 38970,
+      "height": 337
+    },
+    {
+      "frame": 6,
+      "opaque_box_in_cell": [
+        172,
+        51,
+        376,
+        427
+      ],
+      "alpha_pixels": 37891,
+      "height": 376
+    },
+    {
+      "frame": 7,
+      "opaque_box_in_cell": [
+        179,
+        51,
+        376,
+        456
+      ],
+      "alpha_pixels": 38665,
+      "height": 405
+    },
+    {
+      "frame": 8,
+      "opaque_box_in_cell": [
+        192,
+        51,
+        376,
+        459
+      ],
+      "alpha_pixels": 37875,
+      "height": 408
+    }
+  ],
+  "assessment": "Alpha, grid, containment and exact frame uniqueness verified. Handoff into stable hang is visually understandable. Placement of ledge/hand contact and settling speed still need engine testing."
+}

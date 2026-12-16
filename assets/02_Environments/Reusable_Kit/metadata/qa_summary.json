@@ -1,0 +1,10 @@
+{
+  "texture_count": 57,
+  "source_atlases": 8,
+  "decoded_rgba_mib_all_textures": 43.46,
+  "mirroring": "See per-asset manifest flag",
+  "transition_variants_with_both_joins_verified": 14,
+  "max_runtime_dimension": 1920,
+  "in_engine_test": false,
+  "mobile_runtime_test": false
+}

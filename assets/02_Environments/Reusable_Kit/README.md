@@ -1,0 +1,13 @@
+# ENV_01 • Procedural village construction kit
+This is a modular **asset pack**, not a game or a level. Every production texture is independent. The four-section illustration and three alternative village samples are QA compositions rendered from the same PNGs. They are not runtime backgrounds or a fixed campaign map. The earlier Phase A concept paintings stay separate.
+
+## Use the kit
+- Read `metadata/environment_manifest.json` for dimensions, pivots (image-local, top-left origin), attachment points, collision suggestions, horizontal repeat pitch, alpha and suggested mirroring. All dimensions are reference-world pixels; the terrain pitch is 256 px. Wall sections stack at 450 px; closed/open doors are 374 px. Use one uniform entity scale at import; do not independently stretch reusable modules at runtime.
+- Slot a small or wide roof over its matching wall. Doors, shoji windows, balconies and ladders are overlays. Use dedicated facade sockets and assign actual collision only in your engine. Decorations and lantern lighting are non-solid. The open doorway is a frame; place a dark recess or an interior behind it.
+- Sky, moon, stars, far and near mountains, forest, village, near vegetation, mist and each light are independent. Night compositing is a preview treatment, not baked into facades or roofs. The sky is opaque. Disable the moon and stars, fade independent light textures, and tint neutral sprites for daytime. The values in the manifest are recommendations, not an implemented day/night system.
+- For edge transitions, join the exact left/right material IDs in the manifest. Transition sprites blend **terrain material only**. A river bank, cave portal, torii, platform or bridge is placed separately; topology, cave entrances, valid jumps and safe junction rules are not inferred from the transition texture.
+- Mirroring is per record. Use supplied reversed terrain transitions rather than mirroring and forgetting their edge order. Fixed door, route and light anchors must transform consistently.
+- Pixels are taken from native Gemini source images or procedurally authored flat lighting/sky utility textures. Source WebPs are preserved separately, and transparent runtime files are PNGs. Do not ship the source atlases or QA previews as loaded textures.
+
+## QA limits
+Horizontal seams are blended for repeating materials and checked for exact edge equality; the repeat previews show three adjacent copies. Boundary matches are not a claim of invisible texture repetition at every zoom. Layout previews have painted details, but the runtime textures themselves have no players, UI, or collision markings. Real Android performance, streaming, collision, AI navigation and traversal are not implemented or tested.

@@ -1,0 +1,1792 @@
+{
+  "region": "ENV_01",
+  "units": "reference pixels",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "character_height": [
+    280,
+    320
+  ],
+  "base_floor_height": 450,
+  "assets": [
+    {
+      "id": "wall_small",
+      "file": "textures/wall_small.png",
+      "size": [
+        850,
+        450
+      ],
+      "pivot": [
+        425,
+        450
+      ],
+      "category": "architecture",
+      "source": "wall_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "roof_seat": [
+          425,
+          6
+        ],
+        "stack_next_floor": [
+          425,
+          0
+        ],
+        "door_plane_y": 450
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 1530000
+    },
+    {
+      "id": "roof_small",
+      "file": "textures/roof_small.png",
+      "size": [
+        964,
+        215
+      ],
+      "pivot": [
+        482,
+        215
+      ],
+      "category": "architecture",
+      "source": "roof_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            183,
+            11
+          ],
+          [
+            780,
+            11
+          ]
+        ]
+      },
+      "sockets": {
+        "ledge_left": [
+          183,
+          11
+        ],
+        "ledge_right": [
+          780,
+          11
+        ],
+        "wall_seat": [
+          482,
+          204
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 829040
+    },
+    {
+      "id": "wall_wide",
+      "file": "textures/wall_wide.png",
+      "size": [
+        1370,
+        450
+      ],
+      "pivot": [
+        685,
+        450
+      ],
+      "category": "architecture",
+      "source": "wall_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "roof_seat": [
+          685,
+          6
+        ],
+        "stack_next_floor": [
+          685,
+          0
+        ],
+        "door_plane_y": 450
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 2466000
+    },
+    {
+      "id": "roof_wide",
+      "file": "textures/roof_wide.png",
+      "size": [
+        1484,
+        215
+      ],
+      "pivot": [
+        742,
+        215
+      ],
+      "category": "architecture",
+      "source": "roof_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            281,
+            10
+          ],
+          [
+            1202,
+            11
+          ]
+        ]
+      },
+      "sockets": {
+        "ledge_left": [
+          281,
+          10
+        ],
+        "ledge_right": [
+          1202,
+          11
+        ],
+        "wall_seat": [
+          742,
+          204
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 1276240
+    },
+    {
+      "id": "door_closed",
+      "file": "textures/door_closed.png",
+      "size": [
+        221,
+        374
+      ],
+      "pivot": [
+        110,
+        374
+      ],
+      "category": "attachment",
+      "source": "props_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "interaction": [
+          110,
+          366
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 330616
+    },
+    {
+      "id": "window_shoji",
+      "file": "textures/window_shoji.png",
+      "size": [
+        305,
+        191
+      ],
+      "pivot": [
+        152,
+        191
+      ],
+      "category": "attachment",
+      "source": "props_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 233020
+    },
+    {
+      "id": "door_open",
+      "file": "textures/door_open.png",
+      "size": [
+        221,
+        374
+      ],
+      "pivot": [
+        110,
+        374
+      ],
+      "category": "attachment",
+      "source": "props_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "interaction": [
+          110,
+          366
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 330616
+    },
+    {
+      "id": "balcony",
+      "file": "textures/balcony.png",
+      "size": [
+        455,
+        145
+      ],
+      "pivot": [
+        227,
+        145
+      ],
+      "category": "attachment",
+      "source": "props_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            0,
+            127
+          ],
+          [
+            455,
+            127
+          ]
+        ]
+      },
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 263900
+    },
+    {
+      "id": "ladder",
+      "file": "textures/ladder.png",
+      "size": [
+        106,
+        448
+      ],
+      "pivot": [
+        53,
+        448
+      ],
+      "category": "attachment",
+      "source": "props_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "climb_top": [
+          53,
+          8
+        ],
+        "climb_bottom": [
+          53,
+          440
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 189952
+    },
+    {
+      "id": "lantern_unlit",
+      "file": "textures/lantern_unlit.png",
+      "size": [
+        67,
+        102
+      ],
+      "pivot": [
+        33,
+        102
+      ],
+      "category": "attachment",
+      "source": "props_source.webp",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {
+        "hang": [
+          33,
+          0
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 27336
+    },
+    {
+      "id": "cedar_foreground",
+      "file": "textures/cedar_foreground.png",
+      "size": [
+        429,
+        660
+      ],
+      "pivot": [
+        214,
+        660
+      ],
+      "category": "foreground",
+      "source": "nature_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 1132560
+    },
+    {
+      "id": "bamboo_cluster",
+      "file": "textures/bamboo_cluster.png",
+      "size": [
+        455,
+        575
+      ],
+      "pivot": [
+        227,
+        575
+      ],
+      "category": "foreground",
+      "source": "nature_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 1046500
+    },
+    {
+      "id": "maple_foreground",
+      "file": "textures/maple_foreground.png",
+      "size": [
+        261,
+        233
+      ],
+      "pivot": [
+        130,
+        233
+      ],
+      "category": "foreground",
+      "source": "nature_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 243252
+    },
+    {
+      "id": "crate",
+      "file": "textures/crate.png",
+      "size": [
+        122,
+        110
+      ],
+      "pivot": [
+        61,
+        110
+      ],
+      "category": "prop",
+      "source": "nature_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 53680
+    },
+    {
+      "id": "fence",
+      "file": "textures/fence.png",
+      "size": [
+        320,
+        115
+      ],
+      "pivot": [
+        160,
+        115
+      ],
+      "category": "prop",
+      "source": "nature_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 147200
+    },
+    {
+      "id": "bridge",
+      "file": "textures/bridge.png",
+      "size": [
+        512,
+        118
+      ],
+      "pivot": [
+        256,
+        118
+      ],
+      "category": "traversal",
+      "source": "nature_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            102,
+            0
+          ],
+          [
+            409,
+            0
+          ]
+        ]
+      },
+      "sockets": {
+        "left": [
+          102,
+          0
+        ],
+        "right": [
+          409,
+          0
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 241664
+    },
+    {
+      "id": "stone_road",
+      "file": "textures/stone_road.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "forest_ground",
+      "file": "textures/forest_ground.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "cliff_rock",
+      "file": "textures/cliff_rock.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "timber",
+      "file": "textures/timber.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_village_forest",
+      "file": "textures/transition_village_forest.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "stone_road",
+        "right": "forest_ground"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_forest_village",
+      "file": "textures/transition_forest_village.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "forest_ground",
+        "right": "stone_road"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "platform_short",
+      "file": "textures/platform_short.png",
+      "size": [
+        256,
+        68
+      ],
+      "pivot": [
+        128,
+        68
+      ],
+      "category": "traversal",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            0,
+            0
+          ],
+          [
+            256,
+            0
+          ]
+        ]
+      },
+      "sockets": {
+        "ledge_left": [
+          0,
+          4
+        ],
+        "ledge_right": [
+          255,
+          4
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 69632
+    },
+    {
+      "id": "platform_medium",
+      "file": "textures/platform_medium.png",
+      "size": [
+        512,
+        68
+      ],
+      "pivot": [
+        256,
+        68
+      ],
+      "category": "traversal",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            0,
+            0
+          ],
+          [
+            512,
+            0
+          ]
+        ]
+      },
+      "sockets": {
+        "ledge_left": [
+          0,
+          4
+        ],
+        "ledge_right": [
+          511,
+          4
+        ]
+      },
+      "repeat_x": 512,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 139264
+    },
+    {
+      "id": "platform_long",
+      "file": "textures/platform_long.png",
+      "size": [
+        768,
+        68
+      ],
+      "pivot": [
+        384,
+        68
+      ],
+      "category": "traversal",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "one_way_segment": [
+          [
+            0,
+            0
+          ],
+          [
+            768,
+            0
+          ]
+        ]
+      },
+      "sockets": {
+        "ledge_left": [
+          0,
+          4
+        ],
+        "ledge_right": [
+          767,
+          4
+        ]
+      },
+      "repeat_x": 768,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 208896
+    },
+    {
+      "id": "cliff_section",
+      "file": "textures/cliff_section.png",
+      "size": [
+        256,
+        512
+      ],
+      "pivot": [
+        128,
+        512
+      ],
+      "category": "terrain",
+      "source": "terrain_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "solid_rect": [
+          0,
+          0,
+          256,
+          512
+        ]
+      },
+      "sockets": {},
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 524288
+    },
+    {
+      "id": "cave_floor",
+      "file": "textures/cave_floor.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "biome_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "river_bank",
+      "file": "textures/river_bank.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "biome_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "bamboo_ground",
+      "file": "textures/bamboo_ground.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "biome_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "shrine_stone_floor",
+      "file": "textures/shrine_stone_floor.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "terrain",
+      "source": "biome_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": [
+          0,
+          0
+        ],
+        "right": [
+          256,
+          0
+        ]
+      },
+      "repeat_x": 256,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_forest_mountain",
+      "file": "textures/transition_forest_mountain.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "forest_ground",
+        "right": "cliff_rock"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_mountain_forest",
+      "file": "textures/transition_mountain_forest.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "cliff_rock",
+        "right": "forest_ground"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_mountain_cave",
+      "file": "textures/transition_mountain_cave.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "cliff_rock",
+        "right": "cave_floor"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_cave_mountain",
+      "file": "textures/transition_cave_mountain.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "cave_floor",
+        "right": "cliff_rock"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_forest_bamboo",
+      "file": "textures/transition_forest_bamboo.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "forest_ground",
+        "right": "bamboo_ground"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_bamboo_forest",
+      "file": "textures/transition_bamboo_forest.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "bamboo_ground",
+        "right": "forest_ground"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_village_river",
+      "file": "textures/transition_village_river.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "stone_road",
+        "right": "river_bank"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_river_village",
+      "file": "textures/transition_river_village.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "river_bank",
+        "right": "stone_road"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_river_mountain",
+      "file": "textures/transition_river_mountain.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "river_bank",
+        "right": "cliff_rock"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_mountain_river",
+      "file": "textures/transition_mountain_river.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "cliff_rock",
+        "right": "river_bank"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_mountain_shrine",
+      "file": "textures/transition_mountain_shrine.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "cliff_rock",
+        "right": "shrine_stone_floor"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "transition_shrine_mountain",
+      "file": "textures/transition_shrine_mountain.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        256
+      ],
+      "category": "transition",
+      "source": "biome_source.webp + terrain_source.webp",
+      "mirror_x": false,
+      "suggested_collision": {
+        "surface_y": 0
+      },
+      "sockets": {
+        "left": "shrine_stone_floor",
+        "right": "cliff_rock"
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "cave_entrance",
+      "file": "textures/cave_entrance.png",
+      "size": [
+        706,
+        520
+      ],
+      "pivot": [
+        353,
+        520
+      ],
+      "category": "traversal",
+      "source": "landmarks_source.webp",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {
+        "portal_center": [
+          353,
+          458
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 1468480
+    },
+    {
+      "id": "shrine_torii",
+      "file": "textures/shrine_torii.png",
+      "size": [
+        680,
+        550
+      ],
+      "pivot": [
+        340,
+        550
+      ],
+      "category": "scenery",
+      "source": "landmarks_source.webp",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 1496000
+    },
+    {
+      "id": "wooden_stairs",
+      "file": "textures/wooden_stairs.png",
+      "size": [
+        450,
+        285
+      ],
+      "pivot": [
+        225,
+        285
+      ],
+      "category": "traversal",
+      "source": "landmarks_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "suggested_surface_profile": [
+          [
+            15,
+            252
+          ],
+          [
+            91,
+            250
+          ],
+          [
+            209,
+            151
+          ],
+          [
+            270,
+            144
+          ],
+          [
+            367,
+            59
+          ],
+          [
+            426,
+            53
+          ]
+        ]
+      },
+      "sockets": {
+        "left": [
+          15,
+          252
+        ],
+        "right": [
+          426,
+          53
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 513000
+    },
+    {
+      "id": "rock_ledge",
+      "file": "textures/rock_ledge.png",
+      "size": [
+        480,
+        137
+      ],
+      "pivot": [
+        240,
+        137
+      ],
+      "category": "traversal",
+      "source": "landmarks_source.webp",
+      "mirror_x": true,
+      "suggested_collision": {
+        "suggested_surface_profile": [
+          [
+            58,
+            6
+          ],
+          [
+            92,
+            2
+          ],
+          [
+            126,
+            2
+          ],
+          [
+            160,
+            7
+          ],
+          [
+            194,
+            8
+          ],
+          [
+            228,
+            8
+          ],
+          [
+            262,
+            8
+          ],
+          [
+            296,
+            4
+          ],
+          [
+            330,
+            5
+          ],
+          [
+            364,
+            8
+          ],
+          [
+            398,
+            11
+          ]
+        ]
+      },
+      "sockets": {
+        "left": [
+          58,
+          6
+        ],
+        "right": [
+          398,
+          11
+        ]
+      },
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 263040
+    },
+    {
+      "id": "village_silhouette_far",
+      "file": "textures/village_silhouette_far.png",
+      "size": [
+        1030,
+        235
+      ],
+      "pivot": [
+        515,
+        235
+      ],
+      "category": "scenery",
+      "source": "landmarks_source.webp",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1030,
+      "parallax": 0.4,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 968200
+    },
+    {
+      "id": "river_surface",
+      "file": "textures/river_surface.png",
+      "size": [
+        1024,
+        180
+      ],
+      "pivot": [
+        512,
+        180
+      ],
+      "category": "scenery",
+      "source": "landmarks_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1024,
+      "parallax": 1,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 737280
+    },
+    {
+      "id": "mountains_far",
+      "file": "textures/mountains_far.png",
+      "size": [
+        1920,
+        480
+      ],
+      "pivot": [
+        960,
+        480
+      ],
+      "category": "parallax",
+      "source": "parallax_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1920,
+      "parallax": 0.08,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 3686400
+    },
+    {
+      "id": "mountains_mid",
+      "file": "textures/mountains_mid.png",
+      "size": [
+        1920,
+        460
+      ],
+      "pivot": [
+        960,
+        460
+      ],
+      "category": "parallax",
+      "source": "parallax_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1920,
+      "parallax": 0.15,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 3532800
+    },
+    {
+      "id": "forest_far",
+      "file": "textures/forest_far.png",
+      "size": [
+        1920,
+        370
+      ],
+      "pivot": [
+        960,
+        370
+      ],
+      "category": "parallax",
+      "source": "parallax_source.webp",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1920,
+      "parallax": 0.25,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 2841600
+    },
+    {
+      "id": "sky_night_base",
+      "file": "textures/sky_night_base.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "pivot": [
+        960,
+        1080
+      ],
+      "category": "parallax",
+      "source": "authored gradient",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1920,
+      "parallax": 0.02,
+      "blend": "normal",
+      "alpha": "opaque",
+      "decoded_rgba_bytes": 8294400
+    },
+    {
+      "id": "moon_full",
+      "file": "textures/moon_full.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "category": "parallax",
+      "source": "authored independent moon",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 0.03,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "stars_overlay",
+      "file": "textures/stars_overlay.png",
+      "size": [
+        1920,
+        410
+      ],
+      "pivot": [
+        960,
+        410
+      ],
+      "category": "parallax",
+      "source": "authored independent stars",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1920,
+      "parallax": 0.03,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 3148800
+    },
+    {
+      "id": "lantern_glow",
+      "file": "textures/lantern_glow.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "category": "lighting",
+      "source": "authored light overlay",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "add",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "warm_window_glow",
+      "file": "textures/warm_window_glow.png",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        128,
+        128
+      ],
+      "category": "lighting",
+      "source": "authored light overlay",
+      "mirror_x": true,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": null,
+      "parallax": 1,
+      "blend": "add",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 262144
+    },
+    {
+      "id": "ground_mist",
+      "file": "textures/ground_mist.png",
+      "size": [
+        1024,
+        192
+      ],
+      "pivot": [
+        512,
+        192
+      ],
+      "category": "atmosphere",
+      "source": "authored ground mist",
+      "mirror_x": false,
+      "suggested_collision": null,
+      "sockets": {},
+      "repeat_x": 1024,
+      "parallax": 0.9,
+      "blend": "normal",
+      "alpha": "translucent",
+      "decoded_rgba_bytes": 786432
+    }
+  ],
+  "tests": {
+    "stone_road": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "forest_ground": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "cliff_rock": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "timber": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "platform_short": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "platform_medium": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "platform_long": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "cliff_section": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "cave_floor": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "river_bank": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "bamboo_ground": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "shrine_stone_floor": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "village_silhouette_far": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "river_surface": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "mountains_far": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "mountains_mid": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "forest_far": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "sky_night_base": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "stars_overlay": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    },
+    "ground_mist": {
+      "max_edge_delta": 0,
+      "exact_outer_texel_match": true
+    }
+  }
+}

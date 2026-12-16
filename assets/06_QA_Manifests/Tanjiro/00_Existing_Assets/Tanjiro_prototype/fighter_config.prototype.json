@@ -1,0 +1,2511 @@
+{
+  "id": "01_tanjiro",
+  "revision": "first gameplay tuning pass, not engine-tested",
+  "cell_px": [
+    512,
+    512
+  ],
+  "ground_anchor": [
+    256,
+    430
+  ],
+  "facing": "right; mirror art and x coordinates when facing left",
+  "anchor_profiles": {
+    "body": [
+      256,
+      300
+    ],
+    "sword_hilt_default": [
+      282,
+      299
+    ],
+    "vfx_origin_default": [
+      290,
+      305
+    ]
+  },
+  "stage_units": "illustration pixels inside a 512 \u00d7 512 frame; derive world scaling in engine",
+  "moves": [
+    {
+      "move": "light_1",
+      "source": "combat.png",
+      "input": "light",
+      "damage_total": 7,
+      "hitstun_game_frames": 12,
+      "knockback_hint": 5,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [
+        4,
+        6
+      ],
+      "sound_start": "sword_light",
+      "sound_contact": "hit_light",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            0,
+            0
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            0,
+            1
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            0,
+            2
+          ],
+          "time_ms": 62.5,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            0,
+            3
+          ],
+          "time_ms": 62.5,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            0,
+            4
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            0,
+            5
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            0,
+            6
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            0,
+            7
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "light_2",
+      "source": "combat.png",
+      "input": "light during combo window",
+      "damage_total": 8,
+      "hitstun_game_frames": 13,
+      "knockback_hint": 7,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [
+        4,
+        6
+      ],
+      "sound_start": "sword_light",
+      "sound_contact": "hit_light",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            1,
+            0
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            1,
+            1
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            1,
+            2
+          ],
+          "time_ms": 62.5,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            1,
+            3
+          ],
+          "time_ms": 62.5,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            1,
+            4
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            1,
+            5
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            1,
+            6
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            1,
+            7
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "combo_finisher",
+      "source": "combat.png",
+      "input": "light during combo window",
+      "damage_total": 13,
+      "hitstun_game_frames": 20,
+      "knockback_hint": 20,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "sword_heavy",
+      "sound_contact": "hit_heavy",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            2,
+            0
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            2,
+            1
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            2,
+            2
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            2,
+            3
+          ],
+          "time_ms": 71.429,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            2,
+            4
+          ],
+          "time_ms": 71.429,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            2,
+            5
+          ],
+          "time_ms": 71.429,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            2,
+            6
+          ],
+          "time_ms": 71.429,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            2,
+            7
+          ],
+          "time_ms": 71.429,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "heavy",
+      "source": "combat.png",
+      "input": "heavy",
+      "damage_total": 19,
+      "hitstun_game_frames": 24,
+      "knockback_hint": 38,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "sword_heavy",
+      "sound_contact": "hit_heavy",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            3,
+            0
+          ],
+          "time_ms": 83.333,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            3,
+            1
+          ],
+          "time_ms": 83.333,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            3,
+            2
+          ],
+          "time_ms": 83.333,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            3,
+            3
+          ],
+          "time_ms": 83.333,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            3,
+            4
+          ],
+          "time_ms": 83.333,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            3,
+            5
+          ],
+          "time_ms": 83.333,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            3,
+            6
+          ],
+          "time_ms": 83.333,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            3,
+            7
+          ],
+          "time_ms": 83.333,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "low",
+      "source": "combat.png",
+      "input": "down + light",
+      "damage_total": 10,
+      "hitstun_game_frames": 14,
+      "knockback_hint": 10,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "sword_light",
+      "sound_contact": "hit_light",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            4,
+            0
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            4,
+            1
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            4,
+            2
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            385,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            4,
+            3
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            385,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            4,
+            4
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            4,
+            5
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            4,
+            6
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            4,
+            7
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "rising",
+      "source": "combat.png",
+      "input": "down + heavy",
+      "damage_total": 14,
+      "hitstun_game_frames": 23,
+      "knockback_hint": 31,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "sword_heavy",
+      "sound_contact": "hit_heavy",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            5,
+            0
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            5,
+            1
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            5,
+            2
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            5,
+            3
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            5,
+            4
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            5,
+            5
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            5,
+            6
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            5,
+            7
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "airborne",
+      "source": "combat.png",
+      "input": "light in air",
+      "damage_total": 11,
+      "hitstun_game_frames": 16,
+      "knockback_hint": 15,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "sword_light",
+      "sound_contact": "hit_light",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            6,
+            0
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            6,
+            1
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            6,
+            2
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            284,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            6,
+            3
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            284,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            6,
+            4
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            6,
+            5
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            6,
+            6
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            6,
+            7
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "kick",
+      "source": "combat.png",
+      "input": "heavy in air or remap",
+      "damage_total": 10,
+      "hitstun_game_frames": 15,
+      "knockback_hint": 14,
+      "meter_cost_percent": 0,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": null,
+      "sound_contact": "hit_light",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            7,
+            0
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            7,
+            1
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            7,
+            2
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            7,
+            3
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            7,
+            4
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            7,
+            5
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            7,
+            6
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            7,
+            7
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "water_surface_slash",
+      "source": "special_poses.png",
+      "input": "special + forward",
+      "damage_total": 17,
+      "hitstun_game_frames": 21,
+      "knockback_hint": 30,
+      "meter_cost_percent": 15,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "water_wheel",
+      "sound_contact": "water_impact",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            1,
+            0
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            1,
+            1
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            1,
+            2
+          ],
+          "time_ms": 62.5,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            1,
+            3
+          ],
+          "time_ms": 62.5,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            1,
+            4
+          ],
+          "time_ms": 62.5,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            1,
+            5
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            1,
+            6
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            1,
+            7
+          ],
+          "time_ms": 62.5,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "water_wheel",
+      "source": "special_poses.png",
+      "input": "special + up",
+      "damage_total": 21,
+      "hitstun_game_frames": 23,
+      "knockback_hint": 42,
+      "meter_cost_percent": 25,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "water_wheel",
+      "sound_contact": "water_impact",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            2,
+            0
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            2,
+            1
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            2,
+            2
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            2,
+            3
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            2,
+            4
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            2,
+            5
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            2,
+            6
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            2,
+            7
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "flowing_dance",
+      "source": "special_poses.png",
+      "input": "special + down",
+      "damage_total": 24,
+      "hitstun_game_frames": 17,
+      "knockback_hint": 27,
+      "meter_cost_percent": 25,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "water_charge",
+      "sound_contact": "water_impact",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            3,
+            0
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            3,
+            1
+          ],
+          "time_ms": 66.667,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            3,
+            2
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            3,
+            3
+          ],
+          "time_ms": 66.667,
+          "phase": "link",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            3,
+            4
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            3,
+            5
+          ],
+          "time_ms": 66.667,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            3,
+            6
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            3,
+            7
+          ],
+          "time_ms": 66.667,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "constant_flux",
+      "source": "special_poses.png",
+      "input": "special + heavy",
+      "damage_total": 38,
+      "hitstun_game_frames": 28,
+      "knockback_hint": 67,
+      "meter_cost_percent": 50,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "water_charge",
+      "sound_contact": "water_impact",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            4,
+            0
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            4,
+            1
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            4,
+            2
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            4,
+            3
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            4,
+            4
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            4,
+            5
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            4,
+            6
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            4,
+            7
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 8,
+          "source_cell": [
+            5,
+            0
+          ],
+          "time_ms": 76.923,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 9,
+          "source_cell": [
+            5,
+            1
+          ],
+          "time_ms": 76.923,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 10,
+          "source_cell": [
+            5,
+            2
+          ],
+          "time_ms": 76.923,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 11,
+          "source_cell": [
+            5,
+            3
+          ],
+          "time_ms": 76.923,
+          "phase": "link",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 12,
+          "source_cell": [
+            5,
+            4
+          ],
+          "time_ms": 76.923,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            86,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 13,
+          "source_cell": [
+            5,
+            5
+          ],
+          "time_ms": 76.923,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 14,
+          "source_cell": [
+            5,
+            6
+          ],
+          "time_ms": 76.923,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 15,
+          "source_cell": [
+            5,
+            7
+          ],
+          "time_ms": 76.923,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    },
+    {
+      "move": "hinokami_kagura_dance",
+      "source": "special_poses.png",
+      "input": "ultimate",
+      "damage_total": 65,
+      "hitstun_game_frames": 37,
+      "knockback_hint": 98,
+      "meter_cost_percent": 100,
+      "blockable": true,
+      "followup_window_frames": [],
+      "sound_start": "hinokami_slash",
+      "sound_contact": "hinokami_impact",
+      "frames": [
+        {
+          "frame": 0,
+          "source_cell": [
+            6,
+            0
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 1,
+          "source_cell": [
+            6,
+            1
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 2,
+          "source_cell": [
+            6,
+            2
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 3,
+          "source_cell": [
+            6,
+            3
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 4,
+          "source_cell": [
+            6,
+            4
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 5,
+          "source_cell": [
+            6,
+            5
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 6,
+          "source_cell": [
+            6,
+            6
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 7,
+          "source_cell": [
+            6,
+            7
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 8,
+          "source_cell": [
+            7,
+            0
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 9,
+          "source_cell": [
+            7,
+            1
+          ],
+          "time_ms": 71.429,
+          "phase": "startup",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 10,
+          "source_cell": [
+            7,
+            2
+          ],
+          "time_ms": 71.429,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            120,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 11,
+          "source_cell": [
+            7,
+            3
+          ],
+          "time_ms": 71.429,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            120,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 12,
+          "source_cell": [
+            7,
+            4
+          ],
+          "time_ms": 71.429,
+          "phase": "active",
+          "attack_box_xywh": [
+            303,
+            295,
+            120,
+            75
+          ],
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": [
+            289,
+            294
+          ]
+        },
+        {
+          "frame": 13,
+          "source_cell": [
+            7,
+            5
+          ],
+          "time_ms": 71.429,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 14,
+          "source_cell": [
+            7,
+            6
+          ],
+          "time_ms": 71.429,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        },
+        {
+          "frame": 15,
+          "source_cell": [
+            7,
+            7
+          ],
+          "time_ms": 71.429,
+          "phase": "recovery",
+          "attack_box_xywh": null,
+          "hurt_box_xywh": [
+            216,
+            219,
+            78,
+            208
+          ],
+          "vfx_anchor_xy": null
+        }
+      ]
+    }
+  ]
+}

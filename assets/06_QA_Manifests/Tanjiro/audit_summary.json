@@ -1,0 +1,11 @@
+{
+  "expected_asset_rows": 371,
+  "named_png_rows": 346,
+  "states": {
+    "EXISTING — APPROVED": 31,
+    "MISSING": 259,
+    "EXISTING — REQUIRES CORRECTION": 78,
+    "GENERATED": 3
+  },
+  "notes": "Counts are checklist items, not necessarily unique physical files. Existing prototype rows never count as final 16-frame standalone gameplay clips."
+}

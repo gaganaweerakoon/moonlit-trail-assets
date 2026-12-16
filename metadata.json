@@ -1,0 +1,6 @@
+{
+  "name": "Moonlit Trail Asset Studio",
+  "description": "Private local-first asset management, safe ZIP bundle ingestion, SHA-256 deduplication, canonical folder organization, and project export studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
